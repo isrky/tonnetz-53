@@ -1,14 +1,26 @@
 {
 	"status": "varsayım",
-	"note": "V1: AEU'nun 24 perdesi 24 ardışık beşlilik bir zincirdir. Başlangıç perdesi (k0) kaynaktan doğrulanmadı. Sayılar k0'dan bağımsızdır.",
+	"note": "V1: AEU'nun 24 perdesi 24 ardışık beşlilik bir zincirdir. Zincir çargâhın 12 beşli altında başlar (k0 = -12) ve kaynak tablosundaki perde kümesini verir. Tablo ikincil kaynaklardan alındı, bir nazariyat kitabından doğrulanmadı. Sayılar k0'dan bağımsızdır.",
 	"N": 53,
 	"length": 24,
 	"major": 15,
 	"minor": 15,
 	"total": 30,
 	"k0_independent": true,
-	"example_k0": 0,
-	"example_pitches": [
+	"k0": -12,
+	"pitches": [
+		52,
+		30,
+		8,
+		39,
+		17,
+		48,
+		26,
+		4,
+		35,
+		13,
+		44,
+		22,
 		0,
 		31,
 		9,
@@ -20,32 +32,24 @@
 		36,
 		14,
 		45,
-		23,
-		1,
-		32,
-		10,
-		41,
-		19,
-		50,
-		28,
-		6,
-		37,
-		15,
-		46,
-		24
+		23
 	],
-	"example_chords": [
+	"chords": [
 		{
 			"kind": "M",
-			"root": 1
+			"root": 0
 		},
 		{
 			"kind": "M",
-			"root": 6
+			"root": 5
 		},
 		{
 			"kind": "M",
-			"root": 10
+			"root": 9
+		},
+		{
+			"kind": "M",
+			"root": 13
 		},
 		{
 			"kind": "M",
@@ -53,23 +57,23 @@
 		},
 		{
 			"kind": "M",
-			"root": 15
+			"root": 18
 		},
 		{
 			"kind": "M",
-			"root": 19
+			"root": 22
 		},
 		{
 			"kind": "M",
-			"root": 23
+			"root": 27
 		},
 		{
 			"kind": "M",
-			"root": 28
+			"root": 31
 		},
 		{
 			"kind": "M",
-			"root": 32
+			"root": 35
 		},
 		{
 			"kind": "M",
@@ -77,11 +81,11 @@
 		},
 		{
 			"kind": "M",
-			"root": 37
+			"root": 40
 		},
 		{
 			"kind": "M",
-			"root": 41
+			"root": 44
 		},
 		{
 			"kind": "M",
@@ -89,11 +93,7 @@
 		},
 		{
 			"kind": "M",
-			"root": 46
-		},
-		{
-			"kind": "M",
-			"root": 50
+			"root": 49
 		},
 		{
 			"kind": "m",
@@ -101,11 +101,11 @@
 		},
 		{
 			"kind": "m",
-			"root": 1
+			"root": 4
 		},
 		{
 			"kind": "m",
-			"root": 5
+			"root": 8
 		},
 		{
 			"kind": "m",
@@ -113,23 +113,23 @@
 		},
 		{
 			"kind": "m",
-			"root": 10
+			"root": 13
 		},
 		{
 			"kind": "m",
-			"root": 14
+			"root": 17
 		},
 		{
 			"kind": "m",
-			"root": 18
+			"root": 22
 		},
 		{
 			"kind": "m",
-			"root": 23
+			"root": 26
 		},
 		{
 			"kind": "m",
-			"root": 27
+			"root": 30
 		},
 		{
 			"kind": "m",
@@ -137,25 +137,161 @@
 		},
 		{
 			"kind": "m",
-			"root": 32
+			"root": 35
 		},
 		{
 			"kind": "m",
-			"root": 36
+			"root": 39
 		},
 		{
 			"kind": "m",
-			"root": 40
+			"root": 44
 		},
 		{
 			"kind": "m",
-			"root": 45
+			"root": 48
 		},
 		{
 			"kind": "m",
-			"root": 49
+			"root": 52
 		}
 	],
-	"example_chord_components": 1,
-	"example_node_components": 1
+	"chord_components": 1,
+	"node_components": 1,
+	"perdes": [
+		{
+			"name": "Kaba Çargâh",
+			"commas": 0,
+			"chain_index": 0
+		},
+		{
+			"name": "Kaba Nîm Hicaz",
+			"commas": 4,
+			"chain_index": -5
+		},
+		{
+			"name": "Kaba Hicaz",
+			"commas": 5,
+			"chain_index": 7
+		},
+		{
+			"name": "Kaba Dik Hicaz",
+			"commas": 8,
+			"chain_index": -10
+		},
+		{
+			"name": "Yegâh",
+			"commas": 9,
+			"chain_index": 2
+		},
+		{
+			"name": "Kaba Nîm Hisar",
+			"commas": 13,
+			"chain_index": -3
+		},
+		{
+			"name": "Kaba Hisar",
+			"commas": 14,
+			"chain_index": 9
+		},
+		{
+			"name": "Kaba Dik Hisar",
+			"commas": 17,
+			"chain_index": -8
+		},
+		{
+			"name": "Hüseynî Aşîran",
+			"commas": 18,
+			"chain_index": 4
+		},
+		{
+			"name": "Acem Aşîran",
+			"commas": 22,
+			"chain_index": -1
+		},
+		{
+			"name": "Dik Acem Aşîran",
+			"commas": 23,
+			"chain_index": 11
+		},
+		{
+			"name": "Irak",
+			"commas": 26,
+			"chain_index": -6
+		},
+		{
+			"name": "Geveşt",
+			"commas": 27,
+			"chain_index": 6
+		},
+		{
+			"name": "Dik Geveşt",
+			"commas": 30,
+			"chain_index": -11
+		},
+		{
+			"name": "Rast",
+			"commas": 31,
+			"chain_index": 1
+		},
+		{
+			"name": "Nîm Zirgüle",
+			"commas": 35,
+			"chain_index": -4
+		},
+		{
+			"name": "Zirgüle",
+			"commas": 36,
+			"chain_index": 8
+		},
+		{
+			"name": "Dik Zirgüle",
+			"commas": 39,
+			"chain_index": -9
+		},
+		{
+			"name": "Dügâh",
+			"commas": 40,
+			"chain_index": 3
+		},
+		{
+			"name": "Kürdî",
+			"commas": 44,
+			"chain_index": -2
+		},
+		{
+			"name": "Dik Kürdî",
+			"commas": 45,
+			"chain_index": 10
+		},
+		{
+			"name": "Segâh",
+			"commas": 48,
+			"chain_index": -7
+		},
+		{
+			"name": "Bûselik",
+			"commas": 49,
+			"chain_index": 5
+		},
+		{
+			"name": "Dik Bûselik",
+			"commas": 52,
+			"chain_index": -12
+		}
+	],
+	"sources": [
+		{
+			"id": "yilmaz-2020",
+			"citation": "K. Yılmaz, “Arel-Ezgi-Uzdilek ses sistemi üzerine”, Rast Müzikoloji Dergisi 8(1), 2020, s. 2348-2365, DOI 10.12975/pp2348-2365.",
+			"url": "https://dergipark.org.tr/tr/download/article-file/1355125",
+			"supports": "24 perde, çargâh perdesinden tize doğru 11 tam beşli ve 12 tam dörtlü alınarak elde edilir."
+		},
+		{
+			"id": "wikipedia-turkish-makam",
+			"citation": "Wikipedia, “Turkish makam”, perde tablosu (6 Aralık 2026'da okundu).",
+			"url": "https://en.wikipedia.org/wiki/Turkish_makam",
+			"supports": "Perde adları ve kaba çargâhtan koma değerleri."
+		}
+	]
 }

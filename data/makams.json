@@ -1,6 +1,6 @@
 {
 	"status": "varsayım",
-	"note": "V2: Dizilerin koma adımları kaynaktan doğrulanmadı. Karar perdesi 0 alındı.",
+	"note": "V2: Dizilerin koma adımları bir nazariyat kitabından doğrulanmadı. Her dizi kendi karar perdesinden başlatılır (perde numaraları data/aeu.json tablosundan).",
 	"N": 53,
 	"intervals": {
 		"F": 1,
@@ -92,6 +92,7 @@
 				44
 			],
 			"name": "Çargâh",
+			"tonic_name": "Çargâh",
 			"symbols": [
 				"T",
 				"T",
@@ -101,10 +102,11 @@
 				"T",
 				"B"
 			],
-			"fits_in_chain_of_24": true
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
 		},
 		"buselik": {
-			"tonic": 0,
+			"tonic": 40,
 			"steps": [
 				9,
 				4,
@@ -115,22 +117,22 @@
 				9
 			],
 			"pitches": [
+				40,
+				49,
 				0,
 				9,
-				13,
+				18,
 				22,
-				31,
-				35,
-				44
+				31
 			],
 			"chain_indices": [
+				3,
+				5,
 				0,
 				2,
-				50,
+				4,
 				52,
-				1,
-				49,
-				51
+				1
 			],
 			"chain_arc_length": 7,
 			"chords": [],
@@ -150,27 +152,27 @@
 					31
 				],
 				[
-					13,
-					35
+					9,
+					40
 				],
 				[
-					13,
-					44
+					18,
+					40
 				],
 				[
-					22,
-					44
+					18,
+					49
 				]
 			],
 			"node_components": [
 				[
 					0,
 					9,
-					13,
+					18,
 					22,
 					31,
-					35,
-					44
+					40,
+					49
 				]
 			],
 			"chord_components": [],
@@ -184,6 +186,7 @@
 				44
 			],
 			"name": "Bûselik",
+			"tonic_name": "Dügâh",
 			"symbols": [
 				"T",
 				"B",
@@ -193,10 +196,11 @@
 				"T",
 				"T"
 			],
-			"fits_in_chain_of_24": true
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
 		},
 		"kurdi": {
-			"tonic": 0,
+			"tonic": 40,
 			"steps": [
 				4,
 				9,
@@ -207,22 +211,22 @@
 				9
 			],
 			"pitches": [
+				40,
+				44,
 				0,
-				4,
-				13,
+				9,
+				18,
 				22,
-				31,
-				35,
-				44
+				31
 			],
 			"chain_indices": [
+				3,
+				51,
 				0,
-				48,
-				50,
+				2,
+				4,
 				52,
-				1,
-				49,
-				51
+				1
 			],
 			"chain_arc_length": 7,
 			"chords": [],
@@ -238,16 +242,16 @@
 					31
 				],
 				[
-					4,
-					35
+					9,
+					31
 				],
 				[
-					13,
-					35
+					9,
+					40
 				],
 				[
-					13,
-					44
+					18,
+					40
 				],
 				[
 					22,
@@ -257,11 +261,11 @@
 			"node_components": [
 				[
 					0,
-					4,
-					13,
+					9,
+					18,
 					22,
 					31,
-					35,
+					40,
 					44
 				]
 			],
@@ -276,6 +280,7 @@
 				44
 			],
 			"name": "Kürdî",
+			"tonic_name": "Dügâh",
 			"symbols": [
 				"B",
 				"T",
@@ -285,10 +290,11 @@
 				"T",
 				"T"
 			],
-			"fits_in_chain_of_24": true
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
 		},
 		"rast": {
-			"tonic": 0,
+			"tonic": 31,
 			"steps": [
 				9,
 				8,
@@ -299,28 +305,28 @@
 				5
 			],
 			"pitches": [
-				0,
-				9,
-				17,
-				22,
 				31,
 				40,
-				48
+				48,
+				0,
+				9,
+				18,
+				26
 			],
 			"chain_indices": [
-				0,
-				2,
-				45,
-				52,
 				1,
 				3,
-				46
+				46,
+				0,
+				2,
+				4,
+				47
 			],
 			"chain_arc_length": 12,
 			"chords": [
 				{
 					"kind": "M",
-					"root": 0
+					"root": 9
 				},
 				{
 					"kind": "M",
@@ -328,7 +334,7 @@
 				},
 				{
 					"kind": "m",
-					"root": 17
+					"root": 48
 				}
 			],
 			"major_count": 2,
@@ -336,8 +342,130 @@
 			"edges": [
 				[
 					0,
-					17
+					31
 				],
+				[
+					9,
+					26
+				],
+				[
+					9,
+					31
+				],
+				[
+					9,
+					40
+				],
+				[
+					9,
+					48
+				],
+				[
+					18,
+					40
+				],
+				[
+					26,
+					40
+				],
+				[
+					26,
+					48
+				],
+				[
+					31,
+					48
+				]
+			],
+			"node_components": [
+				[
+					0,
+					9,
+					18,
+					26,
+					31,
+					40,
+					48
+				]
+			],
+			"chord_components": [
+				[
+					{
+						"kind": "M",
+						"root": 9
+					},
+					{
+						"kind": "M",
+						"root": 31
+					},
+					{
+						"kind": "m",
+						"root": 48
+					}
+				]
+			],
+			"shape": [
+				0,
+				5,
+				13,
+				22,
+				27,
+				35,
+				44
+			],
+			"name": "Rast",
+			"tonic_name": "Rast",
+			"symbols": [
+				"T",
+				"K",
+				"S",
+				"T",
+				"T",
+				"K",
+				"S"
+			],
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
+		},
+		"ussak": {
+			"tonic": 40,
+			"steps": [
+				8,
+				5,
+				9,
+				9,
+				4,
+				9,
+				9
+			],
+			"pitches": [
+				40,
+				48,
+				0,
+				9,
+				18,
+				22,
+				31
+			],
+			"chain_indices": [
+				3,
+				46,
+				0,
+				2,
+				4,
+				52,
+				1
+			],
+			"chain_arc_length": 12,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 31
+				}
+			],
+			"major_count": 1,
+			"minor_count": 0,
+			"edges": [
 				[
 					0,
 					22
@@ -359,12 +487,8 @@
 					48
 				],
 				[
-					17,
-					31
-				],
-				[
-					17,
-					48
+					18,
+					40
 				],
 				[
 					31,
@@ -375,7 +499,7 @@
 				[
 					0,
 					9,
-					17,
+					18,
 					22,
 					31,
 					40,
@@ -386,123 +510,7 @@
 				[
 					{
 						"kind": "M",
-						"root": 0
-					},
-					{
-						"kind": "M",
 						"root": 31
-					},
-					{
-						"kind": "m",
-						"root": 17
-					}
-				]
-			],
-			"shape": [
-				0,
-				5,
-				13,
-				22,
-				27,
-				35,
-				44
-			],
-			"name": "Rast",
-			"symbols": [
-				"T",
-				"K",
-				"S",
-				"T",
-				"T",
-				"K",
-				"S"
-			],
-			"fits_in_chain_of_24": true
-		},
-		"ussak": {
-			"tonic": 0,
-			"steps": [
-				8,
-				5,
-				9,
-				9,
-				4,
-				9,
-				9
-			],
-			"pitches": [
-				0,
-				8,
-				13,
-				22,
-				31,
-				35,
-				44
-			],
-			"chain_indices": [
-				0,
-				43,
-				50,
-				52,
-				1,
-				49,
-				51
-			],
-			"chain_arc_length": 12,
-			"chords": [
-				{
-					"kind": "M",
-					"root": 44
-				}
-			],
-			"major_count": 1,
-			"minor_count": 0,
-			"edges": [
-				[
-					0,
-					22
-				],
-				[
-					0,
-					31
-				],
-				[
-					8,
-					22
-				],
-				[
-					8,
-					44
-				],
-				[
-					13,
-					35
-				],
-				[
-					13,
-					44
-				],
-				[
-					22,
-					44
-				]
-			],
-			"node_components": [
-				[
-					0,
-					8,
-					13,
-					22,
-					31,
-					35,
-					44
-				]
-			],
-			"chord_components": [
-				[
-					{
-						"kind": "M",
-						"root": 44
 					}
 				]
 			],
@@ -516,6 +524,7 @@
 				44
 			],
 			"name": "Uşşak",
+			"tonic_name": "Dügâh",
 			"symbols": [
 				"K",
 				"S",
@@ -525,129 +534,159 @@
 				"T",
 				"T"
 			],
-			"fits_in_chain_of_24": true
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
 		},
 		"hicaz": {
-			"tonic": 0,
+			"tonic": 40,
 			"steps": [
 				5,
 				12,
 				5,
 				9,
-				4,
-				9,
+				8,
+				5,
 				9
 			],
 			"pitches": [
-				0,
-				5,
-				17,
-				22,
-				31,
-				35,
-				44
+				40,
+				45,
+				4,
+				9,
+				18,
+				26,
+				31
 			],
 			"chain_indices": [
-				0,
-				7,
-				45,
-				52,
-				1,
-				49,
-				51
+				3,
+				10,
+				48,
+				2,
+				4,
+				47,
+				1
 			],
-			"chain_arc_length": 16,
+			"chain_arc_length": 17,
 			"chords": [
 				{
 					"kind": "M",
-					"root": 0
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 40
 				},
 				{
 					"kind": "m",
-					"root": 44
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 31
 				}
 			],
-			"major_count": 1,
-			"minor_count": 1,
+			"major_count": 2,
+			"minor_count": 2,
 			"edges": [
 				[
-					0,
-					17
+					4,
+					18
 				],
 				[
-					0,
-					22
+					4,
+					26
 				],
 				[
-					0,
+					4,
+					40
+				],
+				[
+					9,
+					26
+				],
+				[
+					9,
 					31
 				],
 				[
-					5,
-					22
+					9,
+					40
 				],
 				[
-					5,
-					44
+					9,
+					45
 				],
 				[
-					17,
-					31
+					18,
+					40
 				],
 				[
-					22,
-					44
+					26,
+					40
+				],
+				[
+					31,
+					45
 				]
 			],
 			"node_components": [
 				[
-					0,
-					5,
-					17,
-					22,
+					4,
+					9,
+					18,
+					26,
 					31,
-					44
-				],
-				[
-					35
+					40,
+					45
 				]
 			],
 			"chord_components": [
 				[
 					{
 						"kind": "M",
-						"root": 0
+						"root": 9
+					},
+					{
+						"kind": "M",
+						"root": 40
+					},
+					{
+						"kind": "m",
+						"root": 26
 					}
 				],
 				[
 					{
 						"kind": "m",
-						"root": 44
+						"root": 31
 					}
 				]
 			],
 			"shape": [
 				0,
-				4,
+				5,
 				13,
-				18,
-				30,
-				35,
+				22,
+				27,
+				39,
 				44
 			],
 			"name": "Hicaz",
+			"tonic_name": "Dügâh",
 			"symbols": [
 				"S",
 				"A",
 				"S",
 				"T",
-				"B",
-				"T",
+				"K",
+				"S",
 				"T"
 			],
-			"fits_in_chain_of_24": true
+			"fits_in_chain_of_24": true,
+			"within_aeu": true
 		}
 	},
+	"all_within_aeu": true,
 	"shape_classes": [
 		[
 			"cargah",
@@ -662,6 +701,12 @@
 		],
 		[
 			"ussak"
+		]
+	],
+	"same_pitch_sets": [
+		[
+			"cargah",
+			"buselik"
 		]
 	]
 }

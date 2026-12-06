@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from .aeu import perde_class
 from .chain import chain_index
 from .core import Tonnetz
 
@@ -9,19 +10,27 @@ from .core import Tonnetz
 INTERVALS_53 = {"F": 1, "B": 4, "S": 5, "K": 8, "T": 9, "A": 12}
 
 # [VARSAYIM] V2: kaynaktan doğrulanacak. Brif 4.4.
+# tonic: dizinin karar perdesi (AEU perde adı). Çargâh ve Rast dizileri kendi adlarını taşıyan
+# perdede, öbür diziler dügâh perdesinde karar verir.
 MAKAMS_53 = {
-    "cargah": {"name": "Çargâh", "steps": "T T B T T T B"},
-    "buselik": {"name": "Bûselik", "steps": "T B T T B T T"},
-    "kurdi": {"name": "Kürdî", "steps": "B T T T B T T"},
-    "rast": {"name": "Rast", "steps": "T K S T T K S"},
-    "ussak": {"name": "Uşşak", "steps": "K S T T B T T"},
-    "hicaz": {"name": "Hicaz", "steps": "S A S T B T T"},
+    "cargah": {"name": "Çargâh", "steps": "T T B T T T B", "tonic": "Çargâh"},
+    "buselik": {"name": "Bûselik", "steps": "T B T T B T T", "tonic": "Dügâh"},
+    "kurdi": {"name": "Kürdî", "steps": "B T T T B T T", "tonic": "Dügâh"},
+    "rast": {"name": "Rast", "steps": "T K S T T K S", "tonic": "Rast"},
+    "ussak": {"name": "Uşşak", "steps": "K S T T B T T", "tonic": "Dügâh"},
+    # Yerinde hicaz dörtlüsü (S A S) ve nevâda rast beşlisi (T K S T). TDV İslâm Ansiklopedisi, "Hicaz".
+    "hicaz": {"name": "Hicaz", "steps": "S A S T K S T", "tonic": "Dügâh"},
 }
 
 
 def parse_steps(symbols: str, table: dict[str, int] = INTERVALS_53) -> list[int]:
     """Aralık simgelerini adım sayılarına çevirir: "T T B" -> [9, 9, 4]."""
     return [table[s] for s in symbols.split()]
+
+
+def makam_tonic(key: str) -> int:
+    """Bir makam dizisinin karar perdesinin perde sınıfı (AEU tablosundan)."""
+    return perde_class(MAKAMS_53[key]["tonic"])
 
 
 def scale(t: Tonnetz, tonic: int, steps: list[int]) -> list[int]:

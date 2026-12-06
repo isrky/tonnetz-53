@@ -11,11 +11,18 @@ from math import gcd
 from pathlib import Path
 
 from tonnetz import (
+    AEU_K0,
+    AEU_LENGTH,
+    AEU_N,
+    AEU_SOURCES,
     INTERVALS_53,
     MAKAMS_53,
     TETS,
     Chord,
     Tonnetz,
+    aeu_chain,
+    aeu_pitches,
+    aeu_table,
     analyze,
     chain,
     chain_chords,
@@ -27,6 +34,7 @@ from tonnetz import (
     distances_from,
     formula_range,
     kernel_basis,
+    makam_tonic,
     moving_step,
     parse_steps,
     representatives,
@@ -35,8 +43,6 @@ from tonnetz import (
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 WORDS = ("PL", "PR", "LR")
-AEU_N = 53
-AEU_LENGTH = 24
 
 
 def chord_json(c: Chord) -> dict:
@@ -103,23 +109,27 @@ def export_aeu() -> dict:
     }
     assert len(counts) == 1, "Akor sayısı k0'a bağlı çıktı."
     major, minor = counts.pop()
-    chords = chain_chords(t, AEU_LENGTH, 0)
-    pitches = chain(t, AEU_LENGTH, 0)
+    pitches = aeu_chain(t)
+    assert sorted(pitches) == aeu_pitches(), "Zincir, kaynak tablosundaki perde kümesini vermiyor."
+    chords = t.chords_within(pitches)
     return {
         "status": "varsayım",
-        "note": "V1: AEU'nun 24 perdesi 24 ardışık beşlilik bir zincirdir. "
-        "Başlangıç perdesi (k0) kaynaktan doğrulanmadı. Sayılar k0'dan bağımsızdır.",
+        "note": "V1: AEU'nun 24 perdesi 24 ardışık beşlilik bir zincirdir. Zincir çargâhın 12 beşli "
+        "altında başlar (k0 = -12) ve kaynak tablosundaki perde kümesini verir. Tablo ikincil "
+        "kaynaklardan alındı, bir nazariyat kitabından doğrulanmadı. Sayılar k0'dan bağımsızdır.",
         "N": AEU_N,
         "length": AEU_LENGTH,
         "major": major,
         "minor": minor,
         "total": major + minor,
         "k0_independent": True,
-        "example_k0": 0,
-        "example_pitches": pitches,
-        "example_chords": [chord_json(c) for c in chords],
-        "example_chord_components": len(t.chord_components(chords)),
-        "example_node_components": len(t.node_components(pitches)),
+        "k0": AEU_K0,
+        "pitches": pitches,
+        "chords": [chord_json(c) for c in chords],
+        "chord_components": len(t.chord_components(chords)),
+        "node_components": len(t.node_components(pitches)),
+        "perdes": aeu_table(t),
+        "sources": list(AEU_SOURCES),
     }
 
 
@@ -138,30 +148,38 @@ def export_diameter() -> dict:
 
 def export_makams() -> dict:
     t = Tonnetz.tet(AEU_N)
+    aeu = set(aeu_pitches())
     makams = {}
     for key, m in MAKAMS_53.items():
         steps = parse_steps(m["steps"])
-        info = analyze(t, 0, steps)
+        info = analyze(t, makam_tonic(key), steps)
         ks = info["chain_indices"]
         info.update(
             {
                 "name": m["name"],
+                "tonic_name": m["tonic"],
                 "symbols": m["steps"].split(),
                 "fits_in_chain_of_24": info["chain_arc_length"] <= AEU_LENGTH,
+                "within_aeu": set(info["pitches"]) <= aeu,
             }
         )
         assert ks == [chain_index(t, p) for p in info["pitches"]]
         makams[key] = info
     shapes: dict[tuple, list[str]] = {}
+    pitch_sets: dict[tuple, list[str]] = {}
     for key, info in makams.items():
         shapes.setdefault(tuple(info["shape"]), []).append(key)
+        pitch_sets.setdefault(tuple(sorted(info["pitches"])), []).append(key)
     return {
         "status": "varsayım",
-        "note": "V2: Dizilerin koma adımları kaynaktan doğrulanmadı. Karar perdesi 0 alındı.",
+        "note": "V2: Dizilerin koma adımları bir nazariyat kitabından doğrulanmadı. Her dizi kendi "
+        "karar perdesinden başlatılır (perde numaraları data/aeu.json tablosundan).",
         "N": AEU_N,
         "intervals": INTERVALS_53,
         "makams": makams,
+        "all_within_aeu": all(info["within_aeu"] for info in makams.values()),
         "shape_classes": sorted(shapes.values()),
+        "same_pitch_sets": sorted(v for v in pitch_sets.values() if len(v) > 1),
     }
 
 

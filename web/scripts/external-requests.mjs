@@ -6,7 +6,9 @@
 //
 // Sayfa listesi önce <adres>/sitemap.xml dosyasından, o yoksa yerel yapıdan (build/) okunur.
 // İkisi de yoksa yalnız ana sayfa açılır ve betik bunu uyarı olarak yazar.
-// Cloudflare'in yayın sırasında eklediği istekler (ölçüm betiği, /cdn-cgi/ adresleri) de hata sayılır.
+// Cloudflare'in yayın sırasında eklediği istekler (/cdn-cgi/ adresleri) de hata sayılır.
+// Tek istisna: site.json içinde analytics değeri "cloudflare" ise Cloudflare Web Analytics
+// istekleri (ölçüm betiği ve /cdn-cgi/rum) bilinen istisna olarak ayrı sayılır (brif 8.2).
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { builtRoutes } from './routes.mjs';
@@ -45,15 +47,31 @@ else
 			'Bütün sayfalar için önce `bun run build` çalıştırın.\n'
 	);
 
+/** Proje sahibinin açık bıraktığı Cloudflare Web Analytics isteği mi? */
+function isAnalytics(target) {
+	if (site.analytics !== 'cloudflare') return false;
+	if (target.origin === 'https://static.cloudflareinsights.com')
+		return target.pathname === '/beacon.min.js';
+	return (
+		(target.origin === origin || target.origin === 'https://cloudflareinsights.com') &&
+		target.pathname === '/cdn-cgi/rum'
+	);
+}
+
 const problems = [];
 let total = 0;
+let analytics = 0;
 for (const path of paths) {
 	const page = await context.newPage();
 	const seen = [];
 	page.on('request', (request) => seen.push({ method: request.method(), url: request.url() }));
-	page.on('requestfailed', (request) => problems.push(`${path}: başarısız istek ${request.url()}`));
+	page.on('requestfailed', (request) => {
+		if (!isAnalytics(new URL(request.url())))
+			problems.push(`${path}: başarısız istek ${request.url()}`);
+	});
 	page.on('response', (response) => {
-		if (response.status() >= 400) problems.push(`${path}: ${response.status()} ${response.url()}`);
+		if (response.status() >= 400 && !isAnalytics(new URL(response.url())))
+			problems.push(`${path}: ${response.status()} ${response.url()}`);
 	});
 	await page.goto(origin + path, { waitUntil: 'networkidle' });
 	await page.waitForTimeout(500);
@@ -61,7 +79,8 @@ for (const path of paths) {
 		if (!/^https?:/.test(url)) continue;
 		total++;
 		const target = new URL(url);
-		if (target.origin !== origin) problems.push(`${path}: dış istek ${method} ${url}`);
+		if (isAnalytics(target)) analytics++;
+		else if (target.origin !== origin) problems.push(`${path}: dış istek ${method} ${url}`);
 		else if (target.pathname.startsWith('/cdn-cgi/'))
 			problems.push(`${path}: barındırıcının eklediği istek ${method} ${url}`);
 	}
@@ -76,6 +95,9 @@ if (problems.length > 0) {
 	process.exit(1);
 }
 console.log(
-	`\nSorun yok: ${paths.length} sayfadaki ${total} isteğin hepsi ${origin} adresine gitti.` +
+	`\nSorun yok: ${paths.length} sayfadaki ${total} isteğin ` +
+		(analytics > 0
+			? `${total - analytics} tanesi ${origin} adresine, ${analytics} tanesi Cloudflare Web Analytics'e gitti.`
+			: `hepsi ${origin} adresine gitti.`) +
 		(source ? '' : ' Yalnız ana sayfa denetlendi.')
 );

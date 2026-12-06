@@ -23,7 +23,7 @@ NixOS'ta Playwright için: `export PW_CHROMIUM=$PLAYWRIGHT_BROWSERS_PATH/chromiu
 
 Yayın: `main` dalına her gönderim Cloudflare Workers Builds ile kendiliğinden yayınlanır (kök klasör `web/`, `bun run build`, `npx wrangler deploy`). Elle yayın gerekirse: `bun run build && bunx wrangler deploy`. Yayından sonra `bun run check:external` çalıştırılır. Ayar `wrangler.jsonc` dosyasındadır ve `build/` klasörünü Cloudflare statik varlığı olarak sunar. Bulunamayan adreslerde `build/404.html` sunulur.
 
-Sitenin adresi ve dizine eklenme ayarı `site.json` dosyasındadır. `indexable` değeri `false` iken bütün sayfalar `noindex` etiketi taşır, site haritası üretilmez ve `robots.txt` onu göstermez (brif 8.2). Değer `true` yapılınca `bun run build` ikisini de üretir.
+Sitenin adresi ve dizine eklenme ayarı `site.json` dosyasındadır. Site arama motorlarına açıktır (`indexable: true`, brif 8.2): `bun run build` site haritasını üretir ve `robots.txt` onu gösterir. Değer `false` yapılırsa bütün sayfalar `noindex` etiketi taşır, site haritası üretilmez ve `robots.txt` onu göstermez. `analytics` değeri `"cloudflare"` iken `bun run check:external` Cloudflare Web Analytics isteklerini bilinen istisna sayar.
 
 ## Kurallar
 

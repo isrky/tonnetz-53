@@ -205,11 +205,11 @@ Jüri sunumunda ve stantta kullanılacak görsel katman. İki kullanım: (a) ö�
   - `bun run build` → `web/build/`: herkese açık site. Sayfalar ön işlenir, her sayfanın kendi başlığı ve açıklaması olur.
   - `bun run build:offline` → `web/build-offline/index.html`: sunum bilgisayarında çift tıklamayla açılan tek dosya. Hash yönlendirme kullanır, bütün varlıklar dosyaya gömülüdür, sunucu gerekmez.
 - Herkese açık sitede öğrencilerin adı, okulu ve fotoğrafı izin alınmadan yer almaz.
-- Rapor metni siteye birebir kopyalanmaz. Site kendi kısa anlatımını kullanır. Rapor intihal yazılımıyla tarandığı için, değerlendirme bitmeden önce rapor metninin açık internette bulunması benzerlik sonucunu etkileyebilir. **[AÇIK]** Yayım zamanı için rehberdeki kurallara bakılacak. Sitenin değerlendirme süreci boyunca arama motorlarına açık kalıp kalmayacağına proje sahibi karar verecek. Karar verilene kadar sayfalar `noindex` etiketi taşır (`web/site.json` içinde `indexable: false`). Bu ara çözüm tek satırla geri alınır. `indexable` değeri `false` iken site haritası üretilmez ve `robots.txt` onu göstermez. Değer `true` olunca ikisi de yapıyla birlikte gelir.
+- Rapor metni siteye birebir kopyalanmaz. Site kendi kısa anlatımını kullanır. Rapor intihal yazılımıyla tarandığı için, değerlendirme bitmeden önce rapor metninin açık internette bulunması benzerlik sonucunu etkileyebilir. **[AÇIK]** Yayım zamanı için rehberdeki kurallara bakılacak. Proje sahibinin kararı (6 Aralık 2026): site arama motorlarına açıktır. `web/site.json` içinde `indexable: true` durur, sayfalar `noindex` etiketi taşımaz, site haritası yapıyla birlikte üretilir ve `robots.txt` onu gösterir. Değer `false` yapılırsa bunların hepsi tek satırla geri alınır.
 - Kod sayfaları Python kaynağını ve defter açıklamalarını yayımlar. Öğrencilerin rapor metni bu açıklamalardan cümle almamalıdır.
 - Açık sitede arama motoru ve paylaşım için başlık, açıklama, kanonik adres, dil bağlantıları (hreflang) ve önizleme görseli (`web/static/og.png`, `bun run og` ile üretilir) bulunur. Yine de dış kaynak yüklenmez.
 - Bulunamayan adresler iki dilde ana sayfaya bağlanan bir hata sayfası gösterir (`404.html`).
-- **[AÇIK]** Canlı sitede Cloudflare Web Analytics açıktır (6 Aralık 2026): sayfalar `static.cloudflareinsights.com` adresinden `beacon.min.js` yüklüyor ve `/cdn-cgi/rum` adresine istek gönderiyor. Bu istekler depoda yoktur, Cloudflare yayın sırasında ekler ve yukarıdaki dış kaynak kuralını bozar. Ölçümü Cloudflare panelinden hesap sahibi kapatır. Açık kalacaksa burada ve sitede belirtilmelidir. Yayından sonra `bun run check:external` ile denetlenir.
+- Canlı sitede Cloudflare Web Analytics açıktır ve proje sahibinin kararıyla (6 Aralık 2026) açık kalır: sayfalar `static.cloudflareinsights.com` adresinden `beacon.min.js` yüklüyor ve `/cdn-cgi/rum` adresine istek gönderiyor. Bu istekler depoda yoktur, Cloudflare yayın sırasında ekler. Yukarıdaki dış kaynak kuralının bilinen tek istisnasıdır ve çevrim dışı yapıyı etkilemez. `web/site.json` içinde `analytics: "cloudflare"` olarak kayıtlıdır. `bun run check:external` bu istekleri ayrı sayar, başka her dış isteği hata sayar.
 - Düzlem kafes için SVG. Torus için Three.js (Threlte). Ses için Web Audio API.
 - `src/lib/tonnetz/`: Python çekirdeğinin TypeScript karşılığı. Vitest testleri `data/` altındaki JSON ile karşılaştırma yapar, böylece iki uygulama birbirini denetler.
 - Arayüz Türkçe ve İngilizce (karar: 5 Aralık 2026). Temel dil Türkçedir. Herkese açık sitede İngilizce `/en/` altındadır. Türkçe metinler TDK yazım ve noktalama kurallarına uyar.
@@ -260,7 +260,7 @@ Jüri sunumunda ve stantta kullanılacak görsel katman. İki kullanım: (a) ö�
 4. Tematik alan için son karar (öneri: STEAM).
 5. Rehberin 3.6.6 bölümü ve yapay zekâ kullanım kuralları.
 6. Öğrencilerin sınıf düzeyi, müzik altyapısı ve ekipteki kişi sayısı.
-7. ~~Sitenin alan adı.~~ Yanıtlandı: site `tonnetz.isrky.com` adresinde yayında (Cloudflare). Sitenin değerlendirme süreci boyunca arama motorlarına açık kalıp kalmayacağı kararı bekliyor (bölüm 8.2, şimdilik `noindex`).
+7. ~~Sitenin alan adı.~~ Yanıtlandı: site `tonnetz.isrky.com` adresinde yayında (Cloudflare). Site arama motorlarına açıktır (proje sahibinin kararı, 6 Aralık 2026, bölüm 8.2).
 8. Cloudflare Web Analytics kapatılacak mı, açık kalacaksa sitede nasıl belirtilecek (bölüm 8.2).
 9. Depoya hangi lisans konacak.
 10. Brif herkese açık bir belge olarak siteden bağlanacak mı. Şimdilik sitede “proje belgesi” adıyla anılıyor ve bağlantı verilmiyor.

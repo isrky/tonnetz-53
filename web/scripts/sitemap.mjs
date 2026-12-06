@@ -1,6 +1,6 @@
 // bun run build sonunda çalışır: build/robots.txt ve build/sitemap.xml dosyalarını üretir.
-// site.json içinde indexable false iken sayfalar noindex taşır. Bu durumda site haritası
-// üretilmez ve robots.txt onu göstermez. Değer true olunca ikisi de kendiliğinden gelir.
+// site.json içinde indexable true iken (şimdiki durum) ikisi de üretilir. Değer false yapılırsa
+// sayfalar noindex taşır, site haritası üretilmez ve robots.txt onu göstermez.
 import { readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { build, builtRoutes, root } from './routes.mjs';

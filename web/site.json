@@ -1,4 +1,5 @@
 {
 	"url": "https://tonnetz.isrky.com",
-	"indexable": false
+	"indexable": true,
+	"analytics": "cloudflare"
 }

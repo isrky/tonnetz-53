@@ -32,5 +32,12 @@
 	"assumption_badge": "Varsayım",
 	"footer_source": "Bu sitedeki bütün sayılar Python çekirdeğinin ürettiği veriden gelir ve testlerle denetlenir.",
 	"footer_project": "TÜBİTAK 2204-A matematik projesi",
-	"nav_kod": "Kod"
+	"nav_kod": "Kod",
+	"og_image_alt": "53 bölünmeli Tonnetz kafesi üzerinde 24 perdelik AEU zinciri ve içindeki akorlar.",
+	"error_title": "Bir hata oluştu",
+	"error_text": "Sayfa açılırken bir sorun çıktı. Ana sayfadan yeniden deneyebilirsiniz.",
+	"error_not_found_title": "Sayfa bulunamadı",
+	"error_not_found_text": "Bu adreste bir sayfa yok. Adres yanlış yazılmış ya da sayfa taşınmış olabilir.",
+	"error_home_tr": "Ana sayfaya dön",
+	"error_home_en": "Back to the home page"
 }

@@ -37,12 +37,14 @@ Matematik çekirdeği (`math/` içinde):
 Web sitesi (`web/` içinde, ayrıntı `web/README.md`):
 
 - `bun run dev`: geliştirme sunucusu.
-- `bun run check`: tür denetimi.
+- `bun run check`: tür denetimi. Çeviri dosyalarını önce kendisi derler, temiz klonda da çalışır.
 - `bun run test:unit -- --run --project server`: TypeScript çekirdeğini `data/` ile karşılaştırır.
-- `bun run test:e2e`: iki yapıyı üretir ve her sayfayı iki dilde açar (Playwright).
+- `bun run test:e2e`: iki yapıyı üretir ve her sayfayı iki dilde açar (Playwright). Herkese açık yapı 1280×720, 1920×1080 ve 390×844 görünümlerinde denenir.
 - `bun run lint`: biçim ve ESLint denetimi.
-- `bun run build`: herkese açık site (`web/build/`).
+- `bun run build`: herkese açık site (`web/build/`), site haritasıyla birlikte.
 - `bun run build:offline`: çift tıklamayla açılan tek dosya (`web/build-offline/index.html`).
+
+Yayından sonra (`web/` içinde): `bun run check:external`. Canlı sitedeki sayfaların isteklerini listeler ve başka bir alan adına ya da `/cdn-cgi/` adresine gideni hata sayar.
 
 Veri değişince sıra: `uv run pytest`, `uv run python export.py`, sonra web testleri.
 

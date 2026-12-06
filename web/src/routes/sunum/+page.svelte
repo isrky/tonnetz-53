@@ -24,6 +24,10 @@
 	const ref = Tonnetz.tet(tonnetz[refKey].N);
 	const counts = tonnetz[mainKey];
 	const WORD = 'PL';
+	/** Kafes vektörü, eksi işaretiyle: "5, −6". */
+	const vector = (v: number[]) => v.map((x) => (x < 0 ? `−${-x}` : String(x))).join(', ');
+	/** Çevrimin majör akorlardaki öteleme adımı (0 ile N/2 arasında). */
+	const shift = Math.min(counts.translations[WORD], main.N - counts.translations[WORD]);
 
 	// Adım 2: bir akor ve P, L, R komşuları.
 	const start: Chord = { kind: 'M', root: 0 };
@@ -33,8 +37,8 @@
 	const plrLabel = (c: Chord) => plr.find((n) => sameChord(n.chord, c))?.op ?? null;
 
 	// Adım 4: AEU zinciri.
-	const aeuPitches = new Set(aeu.example_pitches);
-	const aeuChords = new Set((aeu.example_chords as Chord[]).map(chordKey));
+	const aeuPitches = new Set(aeu.pitches);
+	const aeuChords = new Set((aeu.chords as Chord[]).map(chordKey));
 	const formulaRange = chain[mainKey].formula_range;
 
 	// Adım 7: uzaklıklar.
@@ -106,7 +110,9 @@
 				nodes: counts.nodes,
 				edges: counts.edges,
 				triangles: counts.triangles,
-				euler: counts.euler
+				euler: counts.euler,
+				v1: vector(counts.kernel_basis[0]),
+				v2: vector(counts.kernel_basis[1])
 			})
 		},
 		{
@@ -136,7 +142,11 @@
 			numeral: String(cycleMain.length),
 			nav: m.sunum_s6_nav({ n: main.N }),
 			title: m.sunum_s6_title({ n: main.N }),
-			text: m.sunum_s6_text({ length: cycleMain.length, n: main.N })
+			text: m.sunum_s6_text({
+				length: cycleMain.length,
+				n: main.N,
+				d: shift
+			})
 		},
 		{
 			figure: 'heat',

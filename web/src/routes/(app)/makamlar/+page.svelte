@@ -21,6 +21,8 @@
 	type Makam = {
 		name: string;
 		tonic: number;
+		tonic_name: string;
+		within_aeu: boolean;
 		symbols: string[];
 		steps: number[];
 		pitches: number[];
@@ -42,6 +44,7 @@
 	const keys = Object.keys(all) as MakamKey[];
 	const intervals: Record<string, number> = makams.intervals;
 	const classes = makams.shape_classes as MakamKey[][];
+	const pitchGroups = makams.same_pitch_sets as MakamKey[][];
 	const figure = pages.find((p) => p.id === '/makamlar')!.figure;
 	const assumed = makams.status === 'varsayım';
 	/** Bütün şeritler aynı ölçekte çizilir: en uzun yay kadar kare. */
@@ -54,6 +57,9 @@
 	const makam = $derived(all[key]);
 	const pitchSet = $derived(new Set(makam.pitches));
 	const chordSet = $derived(new Set(makam.chords.map(chordKey)));
+	const samePitches = $derived(
+		(pitchGroups.find((g) => g.includes(key)) ?? []).filter((k) => k !== key)
+	);
 	const sameShape = $derived((classes.find((c) => c.includes(key)) ?? []).filter((k) => k !== key));
 
 	/** Dizinin bütün kenarları beşli mi? Öyleyse hiçbir üçgen kapanamaz. */
@@ -148,7 +154,11 @@
 		{#if assumed}
 			<p class="flex items-start gap-2 text-sm text-base-content/80">
 				<span class="mt-0.5 badge shrink-0 badge-sm badge-warning">{m.assumption_badge()}</span>
-				{m.makamlar_assumption({ tonic: makam.tonic })}
+				{m.makamlar_assumption({
+					name: makam.name,
+					tonicName: makam.tonic_name,
+					tonic: makam.tonic
+				})}
 			</p>
 		{/if}
 
@@ -194,6 +204,15 @@
 						</li>
 					{/each}
 				</ol>
+				{#if samePitches.length > 0}
+					<p class="text-sm text-base-content/80">
+						{m.makamlar_same_pitches({
+							name: makam.name,
+							others: samePitches.map((k) => all[k].name).join(', '),
+							size: makam.pitches.length
+						})}
+					</p>
+				{/if}
 			</div>
 
 			<div class="flex flex-wrap gap-2">
@@ -410,6 +429,7 @@
 				<thead>
 					<tr class="whitespace-normal">
 						<th scope="col">{m.makamlar_col_makam()}</th>
+						<th scope="col">{m.makamlar_col_tonic()}</th>
 						<th scope="col">{m.makamlar_col_steps()}</th>
 						<th scope="col" class="text-right">{m.makamlar_col_major()}</th>
 						<th scope="col" class="text-right">{m.makamlar_col_minor()}</th>
@@ -417,6 +437,7 @@
 						<th scope="col" class="text-right">{m.makamlar_col_chord_components()}</th>
 						<th scope="col" class="text-right">{m.makamlar_col_arc()}</th>
 						<th scope="col">{m.makamlar_col_fits({ n: aeu.length })}</th>
+						<th scope="col">{m.makamlar_col_within()}</th>
 					</tr>
 				</thead>
 				<tbody class="tabular-nums">
@@ -438,6 +459,7 @@
 									{/if}
 								</span>
 							</th>
+							<td class="whitespace-nowrap">{row.tonic_name} ({row.tonic})</td>
 							<td class="whitespace-nowrap">
 								<span class="font-display tracking-widest">{row.symbols.join(' ')}</span>
 								<span class="ml-2 text-base-content/70">{row.steps.join(' ')}</span>
@@ -448,6 +470,7 @@
 							<td class="text-right">{row.chord_components.length}</td>
 							<td class="text-right">{row.chain_arc_length}</td>
 							<td>{row.fits_in_chain_of_24 ? m.makamlar_yes() : m.makamlar_no()}</td>
+							<td>{row.within_aeu ? m.makamlar_yes() : m.makamlar_no()}</td>
 						</tr>
 					{/each}
 				</tbody>

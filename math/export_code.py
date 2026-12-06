@@ -36,6 +36,7 @@ FILES = [
     ("plr", "src/tonnetz/plr.py", "package"),
     ("chain", "src/tonnetz/chain.py", "package"),
     ("graph", "src/tonnetz/graph.py", "package"),
+    ("aeu", "src/tonnetz/aeu.py", "package"),
     ("scales", "src/tonnetz/scales.py", "package"),
     ("lattice", "src/tonnetz/lattice.py", "package"),
     ("plot", "src/tonnetz/plot.py", "package"),

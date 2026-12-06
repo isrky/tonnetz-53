@@ -39,7 +39,8 @@ export default defineConfig({
 			},
 			adapter: offline
 				? adapter({ pages: 'build-offline', assets: 'build-offline', fallback: 'index.html' })
-				: adapter(),
+				: // 404.html: bulunamayan adreslerde sunulan hata sayfası (wrangler.jsonc).
+					adapter({ fallback: '404.html' }),
 			...(offline
 				? {
 						router: { type: 'hash' as const },

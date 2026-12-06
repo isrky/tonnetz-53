@@ -61,7 +61,8 @@ Durum etiketleri:
   - Majör: M(x) = {x, x+17, x+31}
   - Minör: m(x) = {x, x+14, x+31}
   - Toplam 53 + 53 = 106 üçgen.
-- Euler karakteristiği: 53 − 159 + 106 = 0. Torusla uyumlu. **[DOĞRULANDI]** (sayım), torus olduğunun ispatı rapora yazılacak.
+- Euler karakteristiği: 53 − 159 + 106 = 0. Torusla uyumlu. **[DOĞRULANDI]** (sayım), torus olduğunun ispatı rapora yazılacak. Euler karakteristiğinin 0 olması torusu Klein şişesinden ayırmaz. İspatın doğal çıkış noktası `lattice.py` içindeki çekirdek tabanıdır (determinantı N).
+- **[DOĞRULANDI]** Her düğümün çevresindeki altı üçgen tek bir halka oluşturur (tablodaki beş bölünme için, `test_vertex_link_is_a_single_cycle`).
 
 ### 3.3 P, L, R dönüşümleri
 
@@ -90,18 +91,21 @@ Her biri bir üçgeni bir kenarı üzerinden komşu üçgene çevirir ve involü
 
 ### 4.1 AEU sistemi içindeki akorlar
 
-- **[VARSAYIM] V1:** AEU'nun 24 perdesi, 24 ardışık saf beşlilik bir zincirdir. 53-TET'te bu, {31k mod 53 : k = k₀, …, k₀+23} kümesidir. Zincirin başlangıç perdesi ve perde adları kaynaktan doğrulanacak.
+- **[VARSAYIM] V1:** AEU'nun 24 perdesi, 24 ardışık saf beşlilik bir zincirdir. 53-TET'te bu, {31k mod 53 : k = k₀, …, k₀+23} kümesidir. Kaba çargâh 0 numaralı perde alınınca k₀ = −12'dir (çargâhtan 11 beşli yukarı, 12 beşli aşağı). İkincil kaynaklarla uyumludur (aşağıdaki kaynak notu). Bir nazariyat kitabından doğrulanınca etiket kaldırılacak.
+- **[DOĞRULANDI]** (V1 altında) k₀ = −12 zinciri, `math/src/tonnetz/aeu.py` içindeki 24 satırlık perde tablosuyla aynı kümeyi verir: 0, 4, 5, 8, 9, 13, 14, 17, 18, 22, 23, 26, 27, 30, 31, 35, 36, 39, 40, 44, 45, 48, 49, 52. Bu tabloda çargâh 0, rast 31, dügâh 40 numaradır. Tablo `data/aeu.json` dosyasına perde adları ve kaynaklarıyla yazılır.
 - **[DOĞRULANDI]** V1 altında 106 akorun tam 30'u (15 majör, 15 minör) tümüyle AEU perdelerinden oluşur. Sonuç k₀ seçiminden bağımsızdır.
 - **Teorem adayı T1:** n ardışık beşlilik bir zincir (9 ≤ n ≤ 45), Z_53 Tonnetz'inde tam 2·(n − 9) üçgen içerir. n = 24 için 30.
   - **[DOĞRULANDI]** Formül tam olarak 9 ≤ n ≤ 45 aralığında tutar (`math/tests/test_brief.py`, bütün n ve k₀ değerleri için kaba kuvvet). n < 9 için sayı 0'dır. n ≥ 46 için zincir beşliler çemberinde sarmalar ve gerçek sayı formülden büyüktür.
-  - **[DOĞRULANDI]** V1 altında 24 perde ve 30 akor ağ üzerinde tek bağlantılı bölge oluşturur (k₀ = 0 örneği).
-  - V1 için kaynak notu (6 Aralık 2026): Bir arama özeti, AEU sisteminin kaba çargâh perdesinden 11 saf beşli yukarı ve 12 saf dörtlü yukarı gidilerek kurulduğunu aktarıyor (bu, 24 ardışık beşlilik zincirle ve çargâhın zincirin 13. perdesi olmasıyla uyumludur). Birincil metin okunamadı (bir PDF erişime kapalı, diğeri çok büyük). Bu yüzden V1 hâlâ varsayımdır. Okunacak kaynaklar: core.ac.uk/download/334949589.pdf ve dergipark.org.tr/en/download/article-file/1355125.
+  - **[DOĞRULANDI]** V1 altında 24 perde ve 30 akor ağ üzerinde tek bağlantılı bölge oluşturur (bütün k₀ değerleri için).
+  - **[DOĞRULANDI]** Aynı formül 12 bölünmede de tutar: açıklık 4'tür ve 4 ≤ n ≤ 9 için akor sayısı 2·(n − 4) çıkar. n = 7 (majör dizi) için 6, yani 3 majör ve 3 minör akor.
+  - V1 için kaynak notu (6 Aralık 2026, güncellendi): K. Yılmaz, “Arel-Ezgi-Uzdilek ses sistemi üzerine”, Rast Müzikoloji Dergisi 8(1), 2020, s. 2348-2365 (dergipark.org.tr/tr/download/article-file/1355125). Makalenin metni, 24 perdenin çargâh perdesinden tize doğru 11 tam beşli ve 12 tam dörtlü alınarak elde edildiğini yazıyor. Makaledeki perde tablosu görsel olduğu için okunamadı. Perde adları ve koma değerleri Wikipedia “Turkish makam” maddesindeki tablodan alındı ve zincirle birebir örtüşüyor. İki kaynak da ikincildir. Hangi nazariyat kitabının esas alınacağına proje sahibi karar verecek (bölüm 10). Bu yüzden V1 etiketi duruyor.
 - **[AÇIK]** Bu 30 üçgenin oluşturduğu bölgenin şekli (şerit mi, bağlantılı mı, sınırı nasıl) çizilip betimlenecek.
 
 ### 4.2 Çevrim teoremi
 
 - **Teorem adayı T2:** N-TET'te küçük üçlü a, büyük üçlü b, beşli a+b adım olsun. PL çevriminin uzunluğu 2N/ebob(N, b), PR çevriminin 2N/ebob(N, a), LR çevriminin 2N/ebob(N, a+b) akordur.
 - **Sonuç:** N asalsa üç çevrim de 2N akorun tümünü dolaşır, yani dual grafta Hamilton çevrimidir.
+- **[DOĞRULANDI]** Formül, 5 ≤ N ≤ 40 aralığında kurulabilen 14.604 (N, a, b) üçlüsünün hepsinde tutar (`test_cycle_length_formula_for_every_triple`). Bir çevrimin bütün akorları dolaşması için tam koşul ebob(N, d) = 1 olmasıdır (d öteleme adımı). N'nin asal olması yeterli koşuldur.
 - **[DOĞRULANDI]** tablo:
 
 | N | (a, b, a+b) | P, L, R adımı | PL | PR | LR |
@@ -131,12 +135,15 @@ Diziler koma adımlarıyla. **[VARSAYIM] V2:** Hepsi bir Türk müziği nazariya
 | Kürdî | B T T T B T T | 4 9 9 9 4 9 9 |
 | Rast | T K S T T K S | 9 8 5 9 9 8 5 |
 | Uşşak | K S T T B T T | 8 5 9 9 4 9 9 |
-| Hicaz | S A S T B T T | 5 12 5 9 4 9 9 |
+| Hicaz | S A S T K S T | 5 12 5 9 8 5 9 |
 
+- **Düzeltme (6 Aralık 2026):** Bu tabloda Hicaz için önce S A S T B T T yazılmıştı. Bu adımlar Hümâyun dizisidir. TDV İslâm Ansiklopedisi, Hicaz dizisini yerinde hicaz dörtlüsüne nevâda rast beşlisinin, Hümâyun dizisini aynı dörtlüye nevâda bûselik beşlisinin eklenmesiyle tanımlar (islamansiklopedisi.org.tr/hicaz--musiki ve /humayun-2). Rast beşlisi T K S T olduğundan Hicaz S A S T K S T olur. Hicaz dörtlüsü 5 + 12 + 5 = 22 koma olduğu için artık ikilinin 12 koma alınması yerindedir. **[AÇIK]** Hümâyun'un yedinci dizi olarak eklenip eklenmeyeceğine proje sahibi karar verecek. Eklenirse şekil sınıfı sayısı 5 olur.
+- **Karar perdeleri:** Çargâh dizisi çargâh (0), Rast dizisi rast (31), öbür diziler dügâh (40) perdesinden başlatılır. Perde numaraları 4.1'deki tablodan gelir. Hicaz ve Hümâyun için durak (dügâh) TDV maddelerinde, Rast, Uşşak ve Çargâh için Wikipedia “Turkish makam” maddesinde yazıyor. Bûselik ve Kürdî'nin dügâhta karar verdiği okunan kaynaklarda açıkça yazmıyor ve V2 kapsamında doğrulanacak.
 - Her dizi için: Tonnetz üzerindeki düğüm kümesi, içerdiği üçgenler, bağlantılılık, beşli zinciri koordinatındaki görünüm.
-- **[DOĞRULANDI]** (V2 altında, `data/makams.json`) Çargâh, Bûselik ve Kürdî dizileri hiçbir Tonnetz üçgeni içermez. Bu dizilerin perdeleri yalnız beşlilerle bağlıdır (zincirde 7 ardışık konum), üçlüleri 18 ya da 13 komadır. Rast 2 majör ve 1 minör, Uşşak 1 majör, Hicaz 1 majör ve 1 minör akor içerir. Altı dizinin hepsi 24 beşlilik zincire sığar.
+- **[DOĞRULANDI]** (V2 altında, `data/makams.json`) Çargâh, Bûselik ve Kürdî dizileri hiçbir Tonnetz üçgeni içermez. Bu dizilerin perdeleri yalnız beşlilerle bağlıdır (zincirde 7 ardışık konum), üçlüleri 18 ya da 13 komadır. Rast 2 majör ve 1 minör, Uşşak 1 majör, Hicaz 2 majör ve 2 minör akor içerir. Hicaz zincirde 17 konumluk bir yaya sığar.
+- **[DOĞRULANDI]** (V1 ve V2 altında) Altı dizi kendi karar perdesinden başlatılınca bütün perdeleri AEU kümesinin içinde kalır. Bu yerleşimde Çargâh ve Bûselik dizileri aynı yedi perdeden oluşur. Akor sayıları ve şekil sınıfları ötelemeden etkilenmez.
 - **[DOĞRULANDI]** (V2 altında) Öteleme ve yansıma altında şekil sınıfları: {Çargâh, Bûselik, Kürdî}, {Rast}, {Uşşak}, {Hicaz}.
-- V2 için kaynak notu (6 Aralık 2026): Aralık simgeleri ve koma değerleri (F 1, B 4, S 5, K 8, T 9, A 12-13) Wikipedia "Turkish makam" maddesindeki tabloyla uyuşuyor. Çargâh dizisi aynı maddedeki perde tablosundan hesaplanınca T T B T T T B çıkıyor. Diğer beş dizinin adımları okunan kaynaklarda açıkça yazmıyor. Hicaz'daki artık ikilinin 12 mi 13 mü olduğu doğrulanmadı. Bûselik ve Rast için kaynaklarda başka biçimler de geçiyor. V2 hâlâ varsayımdır ve bir nazariyat kitabından doğrulanmalıdır.
+- V2 için kaynak notu (6 Aralık 2026): Aralık simgeleri ve koma değerleri (F 1, B 4, S 5, K 8, T 9, A 12-13) Wikipedia "Turkish makam" maddesindeki tabloyla uyuşuyor. Çargâh dizisi aynı maddedeki perde tablosundan hesaplanınca T T B T T T B çıkıyor. Diğer beş dizinin adımları okunan kaynaklarda açıkça yazmıyor. Bûselik ve Rast için kaynaklarda başka biçimler de geçiyor. V2 hâlâ varsayımdır ve bir nazariyat kitabından doğrulanmalıdır.
 
 ## 5. Ön çalışmalar ve özgünlük sınırı
 
@@ -194,17 +201,20 @@ Jüri sunumunda ve stantta kullanılacak görsel katman. İki kullanım: (a) ö�
 - SvelteKit, Svelte 5 (runes), TypeScript, Bun.
 - `adapter-static`. Sunum salonunda internet olmayabilir. Site tümüyle çevrim dışı çalışmalı: CDN yok, dış font yok, bütün varlıklar yerel.
 - Arka uç yok, veritabanı yok, kimlik doğrulama yok.
-- Site herkese açık bir adreste yayımlanacak (Cloudflare, kök alan adı). Aynı kaynaktan iki yapı çıkar (karar: 5 Aralık 2026):
+- Site `tonnetz.isrky.com` adresinde yayındadır (Cloudflare, alt alan adı). Adres ve dizine eklenme ayarı `web/site.json` dosyasındadır. Aynı kaynaktan iki yapı çıkar (karar: 5 Aralık 2026):
   - `bun run build` → `web/build/`: herkese açık site. Sayfalar ön işlenir, her sayfanın kendi başlığı ve açıklaması olur.
   - `bun run build:offline` → `web/build-offline/index.html`: sunum bilgisayarında çift tıklamayla açılan tek dosya. Hash yönlendirme kullanır, bütün varlıklar dosyaya gömülüdür, sunucu gerekmez.
 - Herkese açık sitede öğrencilerin adı, okulu ve fotoğrafı izin alınmadan yer almaz.
-- Rapor metni siteye birebir kopyalanmaz. Site kendi kısa anlatımını kullanır. Rapor intihal yazılımıyla tarandığı için, değerlendirme bitmeden önce rapor metninin açık internette bulunması benzerlik sonucunu etkileyebilir. **[AÇIK]** Yayım zamanı için rehberdeki kurallara bakılacak.
-- Açık sitede arama motoru ve paylaşım için başlık, açıklama ve önizleme görseli bulunur. Yine de dış kaynak yüklenmez.
+- Rapor metni siteye birebir kopyalanmaz. Site kendi kısa anlatımını kullanır. Rapor intihal yazılımıyla tarandığı için, değerlendirme bitmeden önce rapor metninin açık internette bulunması benzerlik sonucunu etkileyebilir. **[AÇIK]** Yayım zamanı için rehberdeki kurallara bakılacak. Sitenin değerlendirme süreci boyunca arama motorlarına açık kalıp kalmayacağına proje sahibi karar verecek. Karar verilene kadar sayfalar `noindex` etiketi taşır (`web/site.json` içinde `indexable: false`). Bu ara çözüm tek satırla geri alınır.
+- Kod sayfaları Python kaynağını ve defter açıklamalarını yayımlar. Öğrencilerin rapor metni bu açıklamalardan cümle almamalıdır.
+- Açık sitede arama motoru ve paylaşım için başlık, açıklama, kanonik adres, dil bağlantıları (hreflang), site haritası ve önizleme görseli (`web/static/og.png`, `bun run og` ile üretilir) bulunur. Yine de dış kaynak yüklenmez.
+- Bulunamayan adresler iki dilde ana sayfaya bağlanan bir hata sayfası gösterir (`404.html`).
+- **[AÇIK]** Canlı sitede Cloudflare Web Analytics açıktır (6 Aralık 2026): sayfalar `static.cloudflareinsights.com` adresinden `beacon.min.js` yüklüyor ve `/cdn-cgi/rum` adresine istek gönderiyor. Bu istekler depoda yoktur, Cloudflare yayın sırasında ekler ve yukarıdaki dış kaynak kuralını bozar. Ölçümü Cloudflare panelinden hesap sahibi kapatır. Açık kalacaksa burada ve sitede belirtilmelidir. Yayından sonra `bun run check:external` ile denetlenir.
 - Düzlem kafes için SVG. Torus için Three.js (Threlte). Ses için Web Audio API.
 - `src/lib/tonnetz/`: Python çekirdeğinin TypeScript karşılığı. Vitest testleri `data/` altındaki JSON ile karşılaştırma yapar, böylece iki uygulama birbirini denetler.
 - Arayüz Türkçe ve İngilizce (karar: 5 Aralık 2026). Temel dil Türkçedir. Herkese açık sitede İngilizce `/en/` altındadır. Türkçe metinler TDK yazım ve noktalama kurallarına uyar.
 - Arayüz bileşenleri daisyUI 5 ile kurulur. Görsel yön: Bauhaus (görünür ızgara, düz renk, geometrik yazı).
-- Projeksiyonda okunurluk: büyük punto, yüksek karşıtlık, açık ve koyu tema, 1920×1080 ve 1280×720'de sınanmış yerleşim.
+- Projeksiyonda okunurluk: büyük punto, yüksek karşıtlık, açık ve koyu tema, 1920×1080 ve 1280×720'de sınanmış yerleşim. Uçtan uca testler ayrıca 390×844 (telefon) görünümünde çalışır.
 - Renk tek başına anlam taşımaz. Majör ve minör üçgenler renk yanında yön ve desenle de ayrılır.
 
 ### 8.3 Sayfalar
@@ -244,10 +254,14 @@ Jüri sunumunda ve stantta kullanılacak görsel katman. İki kullanım: (a) ö�
 
 ## 10. Açık sorular listesi
 
-1. AEU 24 perdesinin beşli zinciri olarak tanımı ve başlangıç perdesi (V1).
-2. Makam dizilerinin koma adımları (V2).
+1. AEU 24 perdesinin beşli zinciri olarak tanımı (V1). Başlangıç konumu ve perde tablosu ikincil kaynaklardan yazıldı (bölüm 4.1). V1 ve V2 için hangi nazariyat kitabının esas alınacağı ve tam metni kimin okuyacağı kararı bekliyor.
+2. Makam dizilerinin koma adımları (V2). Hicaz düzeltildi (bölüm 4.4). Hümâyun'un yedinci dizi olarak eklenip eklenmeyeceği kararı bekliyor.
 3. ~~T1 formülünün geçerli olduğu kesin n aralığı.~~ Yanıtlandı: 9 ≤ n ≤ 45 (bölüm 4.1).
 4. Tematik alan için son karar (öneri: STEAM).
 5. Rehberin 3.6.6 bölümü ve yapay zekâ kullanım kuralları.
 6. Öğrencilerin sınıf düzeyi, müzik altyapısı ve ekipteki kişi sayısı.
-7. Sitenin alan adı. Barındırma yeri Cloudflare olarak belirlendi (`web/wrangler.jsonc` hazır, yayın yapılmadı). Sitenin değerlendirme sürecinden önce mi sonra mı açılacağı.
+7. ~~Sitenin alan adı.~~ Yanıtlandı: site `tonnetz.isrky.com` adresinde yayında (Cloudflare). Sitenin değerlendirme süreci boyunca arama motorlarına açık kalıp kalmayacağı kararı bekliyor (bölüm 8.2, şimdilik `noindex`).
+8. Cloudflare Web Analytics kapatılacak mı, açık kalacaksa sitede nasıl belirtilecek (bölüm 8.2).
+9. Depoya hangi lisans konacak.
+10. Brif herkese açık bir belge olarak siteden bağlanacak mı. Şimdilik sitede “proje belgesi” adıyla anılıyor ve bağlantı verilmiyor.
+11. Sunumun ilk adımındaki cümle. “Bu ağda sayıyor ve ispatlıyoruz.” cümlesi ispatlar yazılana kadar kaldırıldı. Yeni cümleyi öğrenciler yazacak. İspatlar tamamlanınca “Teorem adayı” rozetleri de güncellenecek.

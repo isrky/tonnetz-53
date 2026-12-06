@@ -7,7 +7,9 @@ SvelteKit 3 (Svelte 5 runes), TypeScript, Bun, Tailwind 4, daisyUI 5, Paraglide 
 | Komut                                                                     | İş                                                                                                                    |
 | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | `bun run dev`                                                             | Geliştirme sunucusu.                                                                                                  |
-| `bun run check`                                                           | Tür denetimi (svelte-check).                                                                                          |
+| `bun run check`                                                           | Tür denetimi (svelte-check). Önce çeviri dosyalarını derler (`bun run paraglide`).                                    |
+| `bun run check:external [adres]`                                          | Yayın sonrası dış istek denetimi. Adres verilmezse `site.json` içindeki adresi açar.                                  |
+| `bun run og`                                                              | Paylaşım görselini (`static/og.png`) giriş sayfasındaki kafesten üretir. Önizleme sunucusu açık olmalıdır.            |
 | `bun run test:unit -- --run --project server`                             | TypeScript çekirdeğini `../data/*.json` ile karşılaştırır.                                                            |
 | `bun run build`                                                           | Herkese açık site: `build/`. Ön işlenmiş sayfalar, Türkçe kökte, İngilizce `/en/` altında.                            |
 | `bun run build:offline`                                                   | Çift tıklamayla açılan sürüm: `build-offline/index.html`. Hash yönlendirme, her şey tek dosyada.                      |
@@ -19,7 +21,9 @@ NixOS'ta Playwright için: `export PW_CHROMIUM=$PLAYWRIGHT_BROWSERS_PATH/chromiu
 
 `vite preview` en son üretilen yapıyı sunar. Herkese açık siteyi önizlemeden önce `bun run build` çalıştırın.
 
-Yayın (yalnız istenince): `bun run build && bunx wrangler deploy`. Ayar `wrangler.jsonc` dosyasındadır ve `build/` klasörünü Cloudflare statik varlığı olarak sunar.
+Yayın (yalnız istenince): `bun run build && bunx wrangler deploy`, ardından `bun run check:external`. Ayar `wrangler.jsonc` dosyasındadır ve `build/` klasörünü Cloudflare statik varlığı olarak sunar. Bulunamayan adreslerde `build/404.html` sunulur.
+
+Sitenin adresi ve dizine eklenme ayarı `site.json` dosyasındadır. `indexable` değeri `false` iken bütün sayfalar `noindex` etiketi taşır (brif 8.2).
 
 ## Kurallar
 
@@ -42,7 +46,8 @@ Yayın (yalnız istenince): `bun run build && bunx wrangler deploy`. Ayar `wrang
 | `src/lib/components/ExplorerPage.svelte`  | Keşif sayfası iskeleti: solda büyük rakam, başlık ve denetimler, sağda şekil alanı.                                                                                                                                                        |
 | `src/lib/components/ExportButtons.svelte` | Şekli SVG ve PNG olarak indirir.                                                                                                                                                                                                           |
 | `src/lib/components/Legend.svelte`        | Majör ve minör gösterimi.                                                                                                                                                                                                                  |
-| `src/lib/components/Seo.svelte`           | Sayfa başlığı ve açıklaması. Site adını başlığın sonuna kendisi ekler.                                                                                                                                                                     |
+| `src/lib/components/Seo.svelte`           | Sayfa başlığı, açıklaması, kanonik adres, dil bağlantıları ve paylaşım etiketleri. Site adını başlığın sonuna kendisi ekler.                                                                                                               |
+| `src/routes/+error.svelte`                | Hata sayfası. İki dilde ana sayfaya bağlanır.                                                                                                                                                                                              |
 | `src/lib/components/Torus.svelte`         | Kafesin torusa sarılması (Threlte). `t`, `progress` (0 ile 1 arası), `label`, `bind:canvas`, `resetView()`.                                                                                                                                |
 | `src/lib/audio.svelte.ts`                 | `player.chord`, `player.chordFromRoot`, `player.pitch`, `player.sequence`, `player.tones`, `player.cancel`, `player.f0`. Yeni ses öncekini keser. Sessize alma `prefs.muted` ile denetlenir.                                               |
 | `src/lib/code/`                           | Kod görüntüleyici verisi: `index.ts` (küçük özet, gezinme bunu kullanır), `notebooks.ts`, `source.ts`, `types.ts` (`pick`, `plainTitle`), `reveal.ts`. Büyük dosyalar yalnız kendi sayfalarında yüklenir.                                  |

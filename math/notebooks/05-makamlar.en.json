@@ -1,11 +1,12 @@
 {
   "cells": {
-    "07a1d1b2": "# 5. Makam scales\n\nBrief 4.4: the shape of the scales on the network. V2 (the comma steps) is still an assumption. The tonic is taken as 0.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "07a1d1b2": "# 5. Makam scales\n\nProject document, section 4.4: the shape of the scales on the network. V2 (the comma steps) is still an assumption. Each scale starts on its own tonic.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
     "m-0a32eb7f": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
-    "m-130d58b7": "## Analysing the scales\n\n`parse_steps` turns the interval symbols (T, K, S, B, A) into numbers of commas. `analyze` builds the pitches of the scale starting from the tonic. It then computes the chords the scale contains, the connected components and the arc the scale covers in the chain of fifths. The comma steps rest on assumption V2.",
+    "m-130d58b7": "## Analysing the scales\n\n`parse_steps` turns the interval symbols (T, K, S, B, A) into numbers of commas. `makam_tonic` takes the number of the tonic of the scale from the AEU pitch table. `analyze` builds the pitches of the scale starting from the tonic. It then computes the chords the scale contains, the connected components and the arc the scale covers in the chain of fifths. The last column shows whether all pitches of the scale lie in the AEU set. The comma steps rest on assumption V2.",
     "m-51aa77dd": "## Shape classes\n\n`analyze` also produces a canonical form for each scale. Scales with the same canonical form under translation and reflection give the same shape on the network. The code groups the scales by canonical form.",
     "m-19de4b0f": "## The widths of the thirds\n\nA triangle needs a third of 14 or 17 commas and a fifth of 31 commas. The code lists the widths of the thirds formed by skipping one pitch in each scale. The Çargâh, Bûselik and Kürdî scales have no third of 14 or 17 commas.",
-    "m-767a7ce2": "The six scales are drawn on the lattice. Dark nodes are the pitches of the scale and filled or hatched triangles are the chords it contains."
+    "m-767a7ce2": "The six scales are drawn on the lattice. Dark nodes are the pitches of the scale and filled or hatched triangles are the chords it contains.",
+    "m-6f2a90b4": "## Scales made of the same pitches\n\nThe code groups the scales by their set of pitches and prints the groups that contain more than one scale. Scales in the same group use the same seven pitches and differ only in their tonic."
   },
   "alt": {
     "767a7ce2": [

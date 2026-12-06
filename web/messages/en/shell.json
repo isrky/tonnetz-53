@@ -32,5 +32,12 @@
 	"assumption_badge": "Assumption",
 	"footer_source": "Every number on this site comes from data produced by the Python core and is checked by tests.",
 	"footer_project": "TÜBİTAK 2204-A mathematics project",
-	"nav_kod": "Code"
+	"nav_kod": "Code",
+	"og_image_alt": "The AEU chain of 24 pitches and the chords inside it on the Tonnetz lattice with 53 divisions.",
+	"error_title": "Something went wrong",
+	"error_text": "There was a problem opening this page. You can try again from the home page.",
+	"error_not_found_title": "Page not found",
+	"error_not_found_text": "There is no page at this address. The address may be mistyped or the page may have moved.",
+	"error_home_tr": "Ana sayfaya dön",
+	"error_home_en": "Back to the home page"
 }

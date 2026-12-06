@@ -5,7 +5,7 @@
 	"makamlar_title": "Makam dizileri ağ üzerinde",
 	"makamlar_lede": "{count} makam dizisinin her biri ağda {size} perdedir. Bir makam seçin, şeklini görün ve içindeki akorları dinleyin.",
 	"makamlar_select_label": "Makam seçin",
-	"makamlar_assumption": "Dizilerin koma adımları henüz bir nazariyat kaynağından doğrulanmadı. Karar perdesi her makamda {tonic} alındı.",
+	"makamlar_assumption": "Dizilerin koma adımları henüz bir nazariyat kitabından doğrulanmadı. Her dizi kendi karar perdesinden başlatılır. {name} dizisinin kararı {tonicName} perdesidir ({tonic}).",
 	"makamlar_steps_heading": "Adımlar",
 	"makamlar_step_label": "{symbol}: {commas} koma",
 	"makamlar_steps_sum": "Adımların toplamı {total} komadır, yani bir oktavdır.",
@@ -49,5 +49,8 @@
 	"makamlar_col_fits": "{n} beşliye sığar",
 	"makamlar_yes": "Evet",
 	"makamlar_no": "Hayır",
-	"makamlar_selected": "seçili"
+	"makamlar_selected": "seçili",
+	"makamlar_same_pitches": "{name} ve {others} dizileri bu yerleşimde aynı {size} perdeden oluşur. Yalnız karar perdeleri farklıdır.",
+	"makamlar_col_tonic": "Karar",
+	"makamlar_col_within": "AEU perdelerinin içinde"
 }

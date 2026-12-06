@@ -1,6 +1,6 @@
 {
   "cells": {
-    "ed3a8196": "# 4. The diameter of the Tonnetz graph\n\nBrief 4.3: at most how many steps of a fifth or a third does it take to get from one pitch to another?\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "ed3a8196": "# 4. The diameter of the Tonnetz graph\n\nProject document, section 4.3: at most how many steps of a fifth or a third does it take to get from one pitch to another?\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
     "m-15c44e88": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
     "m-940f39e8": "## Diameter\n\n`distances_from(t, 0)` uses breadth-first search to find the least number of edges from pitch 0 to every pitch. `diameter` is the largest of these distances. The third column is 3d² + 3d + 1. This is the largest number of points reachable within d steps in a hexagonal lattice, and N cannot exceed it. The last column gives how many pitches lie at each distance.",
     "m-0f4e22c2": "## Heat map\n\nThe distances from pitch 0 for 53 divisions are shown on the lattice. The number in each node is the distance, and the colour darkens with distance."

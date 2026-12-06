@@ -5,6 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 import aeu from '../../data/aeu.json' with { type: 'json' };
 import code from '../../data/code-index.json' with { type: 'json' };
 import tonnetz from '../../data/tonnetz.json' with { type: 'json' };
+import site from '../site.json' with { type: 'json' };
 import kodTr from '../messages/tr/kod.json' with { type: 'json' };
 
 const aeuNotebook = code.notebooks.find((n) => n.brief === '4.1')!;
@@ -68,12 +69,48 @@ for (const locale of ['tr', 'en'] as const) {
 	}
 }
 
+test('bulunamayan adres iki dilde ana sayfaya bağlanan hata sayfasını gösterir', async ({
+	page
+}, info) => {
+	test.skip(info.project.name === 'offline', 'Çevrim dışı yapıda adres çubuğu kullanılmaz.');
+	const response = await page.goto('/olmayan-sayfa');
+	expect(response?.status()).toBe(404);
+	await expect(page.locator('h1')).toBeVisible();
+	await expect(page.locator('main a[hreflang="tr"]')).toHaveAttribute('href', '/');
+	await expect(page.locator('main a[hreflang="en"]')).toHaveAttribute('href', '/en');
+});
+
+test('her sayfa kanonik adres ve dil bağlantıları taşır', async ({ page }, info) => {
+	test.skip(info.project.name === 'offline', 'Çevrim dışı yapıda adres etiketi üretilmez.');
+	await page.goto('/en/aeu');
+	await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${site.url}/en/aeu`);
+	await expect(page.locator('link[hreflang="tr"]')).toHaveAttribute('href', `${site.url}/aeu`);
+	await expect(page.locator('link[hreflang="en"]')).toHaveAttribute('href', `${site.url}/en/aeu`);
+	await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
+		'content',
+		`${site.url}/og.png`
+	);
+	await expect(page.locator('meta[name="robots"][content="noindex"]')).toHaveCount(
+		site.indexable ? 0 : 1
+	);
+});
+
 test('gezinme bütün sayfalara ulaşır', async ({ page }, info) => {
 	await open(page, info.project.name, '/');
-	const nav = page.getByRole('navigation').first();
+	// Dar ekranda sayfa bağlantıları çekmecededir. Çekmece her tıklamadan sonra kapanır.
+	const opener = page.locator('label[for="page-drawer"].drawer-button');
+	const inDrawer = await opener.isVisible();
+	const nav = inDrawer ? page.locator('.drawer-side aside') : page.getByRole('navigation').first();
+	const reveal = async () => {
+		if (!inDrawer) return;
+		await opener.click();
+		await expect(nav.getByRole('link').first()).toBeVisible();
+	};
+	await reveal();
 	const count = await nav.getByRole('link').count();
 	expect(count).toBeGreaterThanOrEqual(6);
 	for (let i = 0; i < count; i++) {
+		if (i > 0) await reveal();
 		await nav.getByRole('link').nth(i).click();
 		await expect(page.locator('h1').first()).toBeVisible();
 	}
@@ -101,8 +138,9 @@ test('sunum ok tuşlarıyla ilerler', async ({ page }, info) => {
 	const first = await page.locator('h1').textContent();
 	const seen = new Set([first]);
 	for (let i = 0; i < 8; i++) {
+		const previous = await page.locator('h1').textContent();
 		await page.keyboard.press('ArrowRight');
-		await page.waitForTimeout(150);
+		await expect(page.locator('h1')).not.toHaveText(previous!);
 		seen.add(await page.locator('h1').textContent());
 	}
 	expect(seen.size).toBe(9);

@@ -1,3 +1,5 @@
-# allow crawling everything by default
+# Tarama serbesttir. Dizine eklenme sayfalardaki robots etiketiyle yönetilir (site.json).
 User-agent: *
 Disallow:
+
+Sitemap: https://tonnetz.isrky.com/sitemap.xml

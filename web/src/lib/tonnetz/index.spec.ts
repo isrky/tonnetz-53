@@ -57,10 +57,10 @@ describe('data ile uyum', () => {
 
 	it('AEU zinciri', () => {
 		const t = Tonnetz.tet(aeu.N);
-		const pitches = t.chain(aeu.length, aeu.example_k0);
-		expect(pitches).toEqual(aeu.example_pitches);
+		const pitches = t.chain(aeu.length, aeu.k0);
+		expect(pitches).toEqual(aeu.pitches);
 		const cs = t.chordsWithin(pitches);
-		expect(cs).toEqual(aeu.example_chords);
+		expect(cs).toEqual(aeu.chords);
 		expect(cs.length).toBe(aeu.total);
 	});
 

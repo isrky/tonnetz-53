@@ -1,6 +1,6 @@
 {
   "cells": {
-    "27924495": "# 1. Setup and torus\n\nBrief section 3: pitch classes, edges, triangles, the Euler characteristic and the P, L, R transformations.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "27924495": "# 1. Setup and torus\n\nProject document, section 3: pitch classes, edges, triangles, the Euler characteristic and the P, L, R transformations.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
     "m-41d5e259": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
     "m-7d0c83ba": "## Counts\n\n`Tonnetz.tet(N)` picks the steps closest to the pure intervals in the system that divides the octave into N equal parts: minor third a, major third b and fifth a + b. Nodes, edges and triangles are counted for each N. The Euler characteristic is nodes − edges + triangles. A result of 0 is consistent with the surface being a torus.",
     "m-10965fdb": "## Closed surface check\n\nFor a surface to be closed, every edge must belong to exactly two triangles. The code counts this for all edges. It also checks that every node belongs to exactly six triangles. If one of the `assert` lines failed, the cell would raise an error.",

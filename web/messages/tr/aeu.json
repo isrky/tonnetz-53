@@ -25,7 +25,7 @@
 	"aeu_state_above_title": "Zincir çemberi dolanıyor",
 	"aeu_state_above": "n > {hi} olduğu için formül tutmaz. Zincirin iki ucu beşliler çemberinde birbirine yaklaşır ve yeni akorlar oluşur. Gerçek sayı {count}, formülün verdiği {value} değerinden büyüktür.",
 	"aeu_k0_note": "Başlangıç konumunu değiştirince bölge kafeste yer değiştirir ama akor sayısı aynı kalır.",
-	"aeu_assumption": "AEU'nun {length} perdesinin {length} ardışık beşlilik bir zincir olduğu bir varsayımdır ve zincirin başlangıç perdesi henüz kaynaktan doğrulanmadı.",
+	"aeu_assumption": "AEU'nun {length} perdesinin {length} ardışık beşlilik bir zincir olduğu ikincil kaynaklarla uyumludur, ama henüz bir nazariyat kitabından doğrulanmadı. Zincir çargâh perdesinin {below} beşli altında başlar.",
 	"aeu_mismatch_data": "Uyarı: Canlı sayım ({live}), veri dosyasındaki değerle ({data}) uyuşmuyor.",
 	"aeu_mismatch_rule": "Uyarı: Sayım ({live}), bu aralık için beklenen kurala uymuyor.",
 	"aeu_lattice_caption": "Dolu düğümler zincirdeki {n} perdedir. Dolu üçgenler, üç sesi de zincirde olan {count} akordur.",
@@ -46,5 +46,8 @@
 	"aeu_row_below": "formül yok (n < {lo})",
 	"aeu_row_current": "Şimdiki n",
 	"aeu_lattice_torus": "Ağ torus üzerinde kapandığı için aynı perde birden çok yerde görünür. Kesikli çerçeve, {total} perdenin birer kez geçtiği bölgedir.",
-	"aeu_legend_domain": "Kesikli çerçeve: torusun bir kopyası"
+	"aeu_legend_domain": "Kesikli çerçeve: torusun bir kopyası",
+	"aeu_example_heading": "Tanıdık bir örnek: {N} bölünme",
+	"aeu_example_text": "{N} bölünmede bir akorun sesleri {width} ardışık konuma yayılır ve sayım {lo} ≤ n ≤ {hi} için 2 · (n − {span}) çıkar. n = {n} satırı majör dizidir: {major} majör ve {minor} minör akor içerir.",
+	"aeu_example_caption": "{N} bölünmede zincir uzunluğuna göre akor sayısı"
 }

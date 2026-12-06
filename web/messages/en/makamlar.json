@@ -5,7 +5,7 @@
 	"makamlar_title": "Makam scales on the network",
 	"makamlar_lede": "Each of the {count} makam scales is {size} pitches on the network. Pick a makam, see its shape and listen to the chords inside it.",
 	"makamlar_select_label": "Pick a makam",
-	"makamlar_assumption": "The comma steps of the scales are not yet verified from a music theory source. The tonic is taken as pitch {tonic} for every makam.",
+	"makamlar_assumption": "The comma steps of the scales are not yet verified from a theory book. Each scale starts on its own tonic. The tonic of the {name} scale is the pitch {tonicName} ({tonic}).",
 	"makamlar_steps_heading": "Steps",
 	"makamlar_step_label": "{symbol}: {commas} commas",
 	"makamlar_steps_sum": "The steps add up to {total} commas, which is one octave.",
@@ -49,5 +49,8 @@
 	"makamlar_col_fits": "Fits in {n} fifths",
 	"makamlar_yes": "Yes",
 	"makamlar_no": "No",
-	"makamlar_selected": "selected"
+	"makamlar_selected": "selected",
+	"makamlar_same_pitches": "In this placement the {name} and {others} scales consist of the same {size} pitches. Only their tonics differ.",
+	"makamlar_col_tonic": "Tonic",
+	"makamlar_col_within": "Within the AEU pitches"
 }

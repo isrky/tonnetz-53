@@ -15,7 +15,7 @@
 	import Lattice, { type Mark } from '#lib/components/Lattice.svelte';
 	import Legend from '#lib/components/Legend.svelte';
 	import Seo from '#lib/components/Seo.svelte';
-	import { aeu, chain, tonnetz, type TetKey } from '#lib/data.js';
+	import { aeu, chain, makams, tonnetz, type TetKey } from '#lib/data.js';
 	import { pages } from '#lib/nav.js';
 	import { chordKey, Tonnetz, type Chord, type Kind } from '#lib/tonnetz/index.js';
 	import ChainStrip, { type StripExample } from './ChainStrip.svelte';
@@ -32,8 +32,10 @@
 	const mod = (x: number) => ((x % N) + N) % N;
 
 	let n = $state(aeu.length);
-	let k0 = $state(aeu.example_k0);
-	const isPreset = $derived(n === aeu.length && k0 === aeu.example_k0);
+	/** AEU zincirinin başlangıcı (çargâhın altında, negatif) kaydırıcı aralığına taşınır. */
+	const presetK0 = mod(aeu.k0);
+	let k0 = $state(presetK0);
+	const isPreset = $derived(n === aeu.length && k0 === presetK0);
 
 	const pitches = $derived(new Set(t.chain(n, k0)));
 	const chords = $derived(t.chordsWithin(pitches));
@@ -102,9 +104,17 @@
 		data.table.slice(i * perColumn, (i + 1) * perColumn)
 	);
 
+	// Tanıdık örnek: en küçük bölünmede aynı sayım. Majör dizi, perde sayısı kadar ardışık beşlidir.
+	const exKey = Object.keys(tonnetz)[0] as TetKey;
+	const ex = chain[exKey];
+	const [exLo, exHi] = ex.formula_range;
+	const exRows = ex.table.filter((r) => r.n >= exLo && r.n <= exHi);
+	const scaleSize = Object.values(makams.makams)[0].pitches.length;
+	const exScale = ex.table.find((r) => r.n === scaleSize)!;
+
 	function reset() {
 		n = aeu.length;
-		k0 = aeu.example_k0;
+		k0 = presetK0;
 	}
 
 	// Şerit, hücreler okunur kalacak biçimde satırlara bölünür.
@@ -282,7 +292,7 @@
 		{#if aeu.status === 'varsayım'}
 			<p class="flex items-start gap-2 text-sm text-base-content/80">
 				<span class="mt-0.5 badge shrink-0 badge-sm badge-warning">{m.assumption_badge()}</span>
-				{m.aeu_assumption({ length: aeu.length })}
+				{m.aeu_assumption({ length: aeu.length, below: -aeu.k0 })}
 			</p>
 		{/if}
 	{/snippet}
@@ -422,6 +432,51 @@
 					</div>
 				{/each}
 			</div>
+
+			<section class="flex flex-col gap-3 border-t-[1.5px] border-base-content pt-5">
+				<h2 class="font-display text-2xl font-semibold">
+					{m.aeu_example_heading({ N: tonnetz[exKey].N })}
+				</h2>
+				<p class="max-w-prose leading-relaxed">
+					{m.aeu_example_text({
+						N: tonnetz[exKey].N,
+						width: ex.span + 1,
+						span: ex.span,
+						lo: exLo,
+						hi: exHi,
+						n: exScale.n,
+						major: exScale.major,
+						minor: exScale.minor
+					})}
+				</p>
+				<div class="max-w-full overflow-x-auto">
+					<table class="table w-auto table-sm tabular-nums">
+						<caption class="sr-only">
+							{m.aeu_example_caption({ N: tonnetz[exKey].N })}
+						</caption>
+						<thead>
+							<tr>
+								<th scope="col" class="text-right">{m.aeu_col_n()}</th>
+								<th scope="col" class="text-right">{m.aeu_count_major()}</th>
+								<th scope="col" class="text-right">{m.aeu_count_minor()}</th>
+								<th scope="col" class="text-right">{m.aeu_count_total()}</th>
+								<th scope="col">{m.aeu_col_relation()}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{#each exRows as r (r.n)}
+								<tr class={[r.n === exScale.n && 'bg-base-200 font-bold']}>
+									<th scope="row" class="text-right">{r.n}</th>
+									<td class="text-right">{r.major}</td>
+									<td class="text-right">{r.minor}</td>
+									<td class="text-right">{r.total}</td>
+									<td class="whitespace-nowrap">{m.aeu_row_holds({ span: ex.span })}</td>
+								</tr>
+							{/each}
+						</tbody>
+					</table>
+				</div>
+			</section>
 		</div>
 	{/snippet}
 </ExplorerPage>

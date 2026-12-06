@@ -21,6 +21,15 @@ export default defineConfig({
 	use: { launchOptions, viewport: { width: 1280, height: 720 } },
 	projects: [
 		{ name: 'public', use: { baseURL: 'http://localhost:4173' } },
+		// Brif 8.2: projeksiyon (1920×1080) ve telefon (390×844) görünümleri.
+		{
+			name: 'public-wide',
+			use: { baseURL: 'http://localhost:4173', viewport: { width: 1920, height: 1080 } }
+		},
+		{
+			name: 'public-narrow',
+			use: { baseURL: 'http://localhost:4173', viewport: { width: 390, height: 844 } }
+		},
 		{ name: 'offline', use: { offline: true } }
 	]
 });

@@ -13,8 +13,8 @@
 
 	const d = tonnetz['53'];
 	const t = new Tonnetz(d.N, d.a, d.b);
-	const chainPitches = new Set(aeu.example_pitches);
-	const chainChords = new Set(aeu.example_chords.map((c) => chordKey(c as Chord)));
+	const chainPitches = new Set(aeu.pitches);
+	const chainChords = new Set(aeu.chords.map((c) => chordKey(c as Chord)));
 
 	const nodeMark = (p: number): Mark => (chainPitches.has(p) ? 'on' : 'faint');
 	const chordMark = (c: Chord): Mark => (chainChords.has(chordKey(c)) ? 'on' : 'off');

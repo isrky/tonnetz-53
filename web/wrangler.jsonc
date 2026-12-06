@@ -1,6 +1,6 @@
 {
 	// Cloudflare Workers statik varlıkları: yalnız build/ klasörü sunulur, Worker kodu yoktur.
-	// Yayın: bun run build && bunx wrangler deploy. Site tonnetz.isrky.com adresinde yayındadır (brif 8.2 ve 10).
+	// Yayın: main dalına her gönderimde Workers Builds çalıştırır (bun run build, npx wrangler deploy). Site tonnetz.isrky.com adresinde yayındadır (brif 8.2 ve 10).
 	// Yayın sonrası: bun run check:external (dış istek denetimi).
 	"name": "tonnetz-53",
 	"compatibility_date": "2026-12-01",

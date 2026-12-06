@@ -6,10 +6,10 @@ from .aeu import perde_class
 from .chain import chain_index
 from .core import Tonnetz
 
-# Aralık simgeleri (53-TET'te koma): brif 3.1. A: artık ikili.
+# Aralık simgeleri (53-TET'te koma): proje belgesi, bölüm 3.1. A: artık ikili.
 INTERVALS_53 = {"F": 1, "B": 4, "S": 5, "K": 8, "T": 9, "A": 12}
 
-# [VARSAYIM] V2: kaynaktan doğrulanacak. Brif 4.4.
+# [VARSAYIM] V2: kaynaktan doğrulanacak. Proje belgesi, bölüm 4.4.
 # tonic: dizinin karar perdesi (AEU perde adı). Çargâh ve Rast dizileri kendi adlarını taşıyan
 # perdede, öbür diziler dügâh perdesinde karar verir.
 MAKAMS_53 = {

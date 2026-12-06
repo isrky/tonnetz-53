@@ -4,10 +4,12 @@
 //   bun run check:external                         -> site.json içindeki adres
 //   bun run check:external http://localhost:4173   -> yerel önizleme
 //
-// Sayfa listesi <adres>/sitemap.xml dosyasından okunur. Site haritası yoksa yalnız ana sayfa açılır.
+// Sayfa listesi önce <adres>/sitemap.xml dosyasından, o yoksa yerel yapıdan (build/) okunur.
+// İkisi de yoksa yalnız ana sayfa açılır ve betik bunu uyarı olarak yazar.
 // Cloudflare'in yayın sırasında eklediği istekler (ölçüm betiği, /cdn-cgi/ adresleri) de hata sayılır.
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
+import { builtRoutes } from './routes.mjs';
 
 const site = JSON.parse(readFileSync(new URL('../site.json', import.meta.url), 'utf8'));
 const origin = new URL(process.argv[2] ?? site.url).origin;
@@ -17,22 +19,35 @@ const browser = await chromium.launch(
 );
 const context = await browser.newContext();
 
+/** Denetlenecek sayfalar ve listenin nereden geldiği. */
 async function pageList() {
 	try {
 		const response = await context.request.get(`${origin}/sitemap.xml`);
-		if (!response.ok()) return ['/'];
-		const paths = [...(await response.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(
-			(match) => new URL(match[1]).pathname
-		);
-		return paths.length > 0 ? paths : ['/'];
+		if (response.ok()) {
+			const paths = [...(await response.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+				(match) => new URL(match[1]).pathname
+			);
+			if (paths.length > 0) return { paths, source: `${origin}/sitemap.xml` };
+		}
 	} catch {
-		return ['/'];
+		// Site haritası okunamadı, yerel yapıya bakılır.
 	}
+	const local = builtRoutes();
+	if (local.length > 0) return { paths: local, source: 'yerel yapı (build/)' };
+	return { paths: ['/'], source: null };
 }
+
+const { paths, source } = await pageList();
+if (source) console.log(`Sayfa listesi: ${source}, ${paths.length} sayfa\n`);
+else
+	console.warn(
+		'UYARI: Site haritası da yerel yapı da bulunamadı. Yalnız ana sayfa denetlenecek.\n' +
+			'Bütün sayfalar için önce `bun run build` çalıştırın.\n'
+	);
 
 const problems = [];
 let total = 0;
-for (const path of await pageList()) {
+for (const path of paths) {
 	const page = await context.newPage();
 	const seen = [];
 	page.on('request', (request) => seen.push({ method: request.method(), url: request.url() }));
@@ -60,4 +75,7 @@ if (problems.length > 0) {
 	for (const problem of [...new Set(problems)]) console.error(`  ${problem}`);
 	process.exit(1);
 }
-console.log(`\nSorun yok: ${total} isteğin hepsi ${origin} adresine gitti.`);
+console.log(
+	`\nSorun yok: ${paths.length} sayfadaki ${total} isteğin hepsi ${origin} adresine gitti.` +
+		(source ? '' : ' Yalnız ana sayfa denetlendi.')
+);

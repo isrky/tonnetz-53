@@ -1,5 +1,5 @@
 {
-  "init": "The N-TET Tonnetz computation core. This file gathers the public functions of the package and lists the equal divisions used in the brief's table.",
+  "init": "The N-TET Tonnetz computation core. This file gathers the public functions of the package and lists the equal divisions used in the table of the project document.",
   "core": "N-TET Tonnetz: nodes, edges, triangles.\n\nThe pitch classes are Z_N. a is the minor third, b the major third and a + b the fifth (in steps). The major chord is M(x) = {x, x + b, x + a + b} and the minor chord is m(x) = {x, x + a, x + a + b}.",
   "core.Chord": "A triangle (chord). kind: \"M\" for major, \"m\" for minor. root: the pitch class of the root.",
   "core.Tonnetz": "The Tonnetz on Z_N built from the steps a (minor third) and b (major third).\n\nThe nodes are the pitch classes. Two nodes are joined by an edge when they are a, b or a + b steps apart. The constructor rejects degenerate parameters: the six directions (±a, ±b, ±(a + b)) must be non-zero and distinct, and the network must be connected.",
@@ -57,5 +57,5 @@
   "plot": "Matplotlib drawings for the report figures (optional dependency: matplotlib).\n\nSame layout as the lattice on the site: the fifth is horizontal, the major third goes 60 degrees up. Major triangles point up and are filled, minor triangles point down and are hatched.",
   "plot.draw_lattice": "Draws a window of the lattice.\n\nchords: the chords to fill. nodes: the pitches to highlight (if None, all are plain). node_values: if a pitch -> number dictionary is given, the nodes are coloured as a heat map.",
   "export": "Produces the JSON for the web site and the report: ../data/*.json.\n\nRun with: uv run python export.py. No number on the site is entered by hand. They all come from here.",
-  "test_brief": "One test for each ([DOĞRULANDI], verified) number in the brief. Section numbers follow docs/PROJE-BRIFI.md."
+  "test_brief": "One test for each ([DOĞRULANDI], verified) number in the project document. Section numbers follow that document."
 }

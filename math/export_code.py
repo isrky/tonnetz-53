@@ -433,7 +433,7 @@ def export_notebook(path: Path, names: dict[str, str], methods: dict[str, str]) 
         raise ExportError(f"{slug}.en.json içinde karşılığı olmayan kimlikler: {orphans}")
     brief = nb["metadata"].get("tonnetz", {}).get("brief")
     if not title or not brief:
-        raise ExportError(f"{slug}: başlık ya da brif bölümü eksik.")
+        raise ExportError(f"{slug}: başlık ya da proje belgesi bölümü eksik.")
     return {"slug": slug, "file": f"math/notebooks/{path.name}", "brief": brief, "title": title, "cells": cells}, images
 
 

@@ -1,4 +1,4 @@
-"""Brifteki ([DOĞRULANDI]) her sayı için bir test. Bölüm numaraları docs/PROJE-BRIFI.md'ye göre."""
+"""Proje belgesindeki ([DOĞRULANDI]) her sayı için bir test. Bölüm numaraları o belgeye göredir."""
 
 from math import gcd
 
@@ -41,7 +41,7 @@ from tonnetz import (
     translation,
 )
 
-# Brif 4.2 tablosu: N -> ((a, b, a+b), (P, L, R adımı), (PL, PR, LR çevrimi))
+# Proje belgesi, bölüm 4.2 tablosu: N -> ((a, b, a+b), (P, L, R adımı), (PL, PR, LR çevrimi))
 TABLE = {
     12: ((3, 4, 7), (1, 1, 2), (6, 8, 24)),
     19: ((5, 6, 11), (1, 2, 3), (38, 38, 38)),
@@ -341,7 +341,7 @@ def test_makam_steps_close_the_octave(key):
     assert len(set(scale(T53, makam_tonic(key), steps))) == 7
 
 
-def test_makam_steps_match_brief():
+def test_makam_steps_match_document():
     assert parse_steps(MAKAMS_53["cargah"]["steps"]) == [9, 9, 4, 9, 9, 9, 4]
     assert parse_steps(MAKAMS_53["buselik"]["steps"]) == [9, 4, 9, 9, 4, 9, 9]
     assert parse_steps(MAKAMS_53["kurdi"]["steps"]) == [4, 9, 9, 9, 4, 9, 9]

@@ -41,7 +41,7 @@ Web sitesi (`web/` içinde, ayrıntı `web/README.md`):
 - `bun run test:unit -- --run --project server`: TypeScript çekirdeğini `data/` ile karşılaştırır.
 - `bun run test:e2e`: iki yapıyı üretir ve her sayfayı iki dilde açar (Playwright). Herkese açık yapı 1280×720, 1920×1080 ve 390×844 görünümlerinde denenir.
 - `bun run lint`: biçim ve ESLint denetimi.
-- `bun run build`: herkese açık site (`web/build/`), site haritasıyla birlikte.
+- `bun run build`: herkese açık site (`web/build/`). `robots.txt` dosyasını ve, `web/site.json` içinde `indexable` değeri `true` ise, site haritasını da üretir.
 - `bun run build:offline`: çift tıklamayla açılan tek dosya (`web/build-offline/index.html`).
 
 Yayından sonra (`web/` içinde): `bun run check:external`. Canlı sitedeki sayfaların isteklerini listeler ve başka bir alan adına ya da `/cdn-cgi/` adresine gideni hata sayar.

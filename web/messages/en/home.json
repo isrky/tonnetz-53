@@ -1,0 +1,19 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"home_title": "The 53-Comma Tonnetz: Turkish music pitches on a torus",
+	"home_question": "Where does the 24-pitch system of Turkish music sit on the 53-comma Tonnetz torus?",
+	"home_lede": "In the network that divides the octave into 53 equal commas, every triangle is a chord. Here you can walk the network, listen to the chords and see how each number is computed.",
+	"home_cta": "Open the lattice",
+	"home_figure_caption": "A piece of the 53-pitch network. Dark nodes form a chain of 24 consecutive fifths. Filled triangles are the {total} chords whose notes all lie in that chain.",
+	"home_assumption": "That the AEU pitches are this chain, and where the chain starts, has not yet been confirmed from a source. The chord count does not depend on the starting pitch.",
+	"home_pages_heading": "Numbers and pages",
+	"home_page_tonnetz": "{nodes} pitches, {edges} edges, {triangles} triangles. Touch a triangle and hear the chord.",
+	"home_page_torus": "The lattice bends and closes on itself. The Euler characteristic comes out as {euler}.",
+	"home_page_aeu": "The 24-pitch chain contains exactly {total} chords. Make the chain longer or shorter.",
+	"home_page_cevrimler": "With 53 divisions the PL cycle visits all {long} chords. With 12 divisions it closes after {short}.",
+	"home_page_cap": "Any two pitches are at most {diameter} steps apart.",
+	"home_page_makamlar": "The shapes of {count} makam scales on the network and the chords they contain.",
+	"home_page_sunum": "Full-screen mode for the ten-minute talk. Arrow keys move it forward.",
+	"home_open": "Open the {page} page",
+	"home_page_kod": "{notebooks} notebooks and {files} source files. Read the code that computes each number."
+}

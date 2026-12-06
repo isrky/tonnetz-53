@@ -1,0 +1,161 @@
+{
+	"status": "varsayım",
+	"note": "V1: AEU'nun 24 perdesi 24 ardışık beşlilik bir zincirdir. Başlangıç perdesi (k0) kaynaktan doğrulanmadı. Sayılar k0'dan bağımsızdır.",
+	"N": 53,
+	"length": 24,
+	"major": 15,
+	"minor": 15,
+	"total": 30,
+	"k0_independent": true,
+	"example_k0": 0,
+	"example_pitches": [
+		0,
+		31,
+		9,
+		40,
+		18,
+		49,
+		27,
+		5,
+		36,
+		14,
+		45,
+		23,
+		1,
+		32,
+		10,
+		41,
+		19,
+		50,
+		28,
+		6,
+		37,
+		15,
+		46,
+		24
+	],
+	"example_chords": [
+		{
+			"kind": "M",
+			"root": 1
+		},
+		{
+			"kind": "M",
+			"root": 6
+		},
+		{
+			"kind": "M",
+			"root": 10
+		},
+		{
+			"kind": "M",
+			"root": 14
+		},
+		{
+			"kind": "M",
+			"root": 15
+		},
+		{
+			"kind": "M",
+			"root": 19
+		},
+		{
+			"kind": "M",
+			"root": 23
+		},
+		{
+			"kind": "M",
+			"root": 28
+		},
+		{
+			"kind": "M",
+			"root": 32
+		},
+		{
+			"kind": "M",
+			"root": 36
+		},
+		{
+			"kind": "M",
+			"root": 37
+		},
+		{
+			"kind": "M",
+			"root": 41
+		},
+		{
+			"kind": "M",
+			"root": 45
+		},
+		{
+			"kind": "M",
+			"root": 46
+		},
+		{
+			"kind": "M",
+			"root": 50
+		},
+		{
+			"kind": "m",
+			"root": 0
+		},
+		{
+			"kind": "m",
+			"root": 1
+		},
+		{
+			"kind": "m",
+			"root": 5
+		},
+		{
+			"kind": "m",
+			"root": 9
+		},
+		{
+			"kind": "m",
+			"root": 10
+		},
+		{
+			"kind": "m",
+			"root": 14
+		},
+		{
+			"kind": "m",
+			"root": 18
+		},
+		{
+			"kind": "m",
+			"root": 23
+		},
+		{
+			"kind": "m",
+			"root": 27
+		},
+		{
+			"kind": "m",
+			"root": 31
+		},
+		{
+			"kind": "m",
+			"root": 32
+		},
+		{
+			"kind": "m",
+			"root": 36
+		},
+		{
+			"kind": "m",
+			"root": 40
+		},
+		{
+			"kind": "m",
+			"root": 45
+		},
+		{
+			"kind": "m",
+			"root": 49
+		}
+	],
+	"example_chord_components": 1,
+	"example_node_components": 1
+}

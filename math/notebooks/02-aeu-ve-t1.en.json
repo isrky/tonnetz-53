@@ -1,0 +1,25 @@
+{
+  "cells": {
+    "a652cc28": "# 2. The AEU chain and T1\n\nBrief 4.1: the number of triangles contained in a chain of n consecutive fifths. V1 (AEU = a chain of 24 fifths) is still an assumption.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "m-88d7e2c4": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
+    "m-5ed255d1": "## The chain of 24 pitches\n\n`chain_chords(t53, 24, k0)` takes 24 consecutive pitches of the chain of fifths starting at position k₀ and lists the chords whose notes all lie in this set. The loop tries all 53 starting positions and collects the (major, minor) count pairs in a set. A single pair in the set shows that the count does not depend on k₀.",
+    "m-aeec04ba": "## Brute force for every n\n\n`chain_count_table` counts the triangles one by one for every chain length n from 0 to N. `chain_span` gives the span a triangle covers in the chain. `formula_range` finds the range of n where the count agrees with the formula 2·(n − span). The last column of the table shows for each row whether the formula holds.",
+    "m-5a81980c": "The count and the formula are shown in one plot. The dots are the brute-force count. The line is the value of the formula over the range where it holds. The dotted vertical line marks n = 24.",
+    "m-4725f04f": "## The shape of the region\n\nFor k₀ = 0 the 24 pitches and the chords they contain are drawn on the lattice. `node_components` and `chord_components` count how many pieces the region has. Both being 1 shows that the region is one piece. The tests run the same check for every k₀.",
+    "m-75627df1": "## Other divisions\n\nThe same computation is repeated for every N in the table. The span and the range where the formula holds change with N."
+  },
+  "alt": {
+    "5a81980c": [
+      {
+        "tr": "Zincir uzunluğu n değerine karşı üçgen sayısı grafiği. Sayım noktaları formülün tuttuğu aralıkta formül doğrusunun üzerindedir, aralığın sonrasında doğrunun üstüne çıkar.",
+        "en": "Plot of the number of triangles against chain length n. The count dots lie on the formula line over the range where the formula holds and rise above it after that range."
+      }
+    ],
+    "4725f04f": [
+      {
+        "tr": "53 bölünmeli kafeste 24 perdelik zincir. Zincirin perdeleri koyu düğümlerle, içerdiği majör akorlar dolu, minör akorlar taralı üçgenlerle gösterilmiş.",
+        "en": "The chain of 24 pitches on the lattice with 53 divisions. The pitches of the chain are dark nodes, the major chords it contains are filled triangles and the minor chords are hatched triangles."
+      }
+    ]
+  }
+}

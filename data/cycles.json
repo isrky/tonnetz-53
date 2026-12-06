@@ -1,0 +1,3725 @@
+{
+	"12": {
+		"PL": {
+			"length": 6,
+			"formula": 6,
+			"hamiltonian": false,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				}
+			]
+		},
+		"PR": {
+			"length": 8,
+			"formula": 8,
+			"hamiltonian": false,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				}
+			]
+		},
+		"LR": {
+			"length": 24,
+			"formula": 24,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 9
+				}
+			]
+		}
+	},
+	"19": {
+		"PL": {
+			"length": 38,
+			"formula": 38,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				}
+			]
+		},
+		"PR": {
+			"length": 38,
+			"formula": 38,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				}
+			]
+		},
+		"LR": {
+			"length": 38,
+			"formula": 38,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 14
+				}
+			]
+		}
+	},
+	"31": {
+		"PL": {
+			"length": 62,
+			"formula": 62,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				}
+			]
+		},
+		"PR": {
+			"length": 62,
+			"formula": 62,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				}
+			]
+		},
+		"LR": {
+			"length": 62,
+			"formula": 62,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 23
+				}
+			]
+		}
+	},
+	"41": {
+		"PL": {
+			"length": 82,
+			"formula": 82,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 39
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				}
+			]
+		},
+		"PR": {
+			"length": 82,
+			"formula": 82,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 39
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				}
+			]
+		},
+		"LR": {
+			"length": 82,
+			"formula": 82,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 39
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 30
+				}
+			]
+		}
+	},
+	"53": {
+		"PL": {
+			"length": 106,
+			"formula": 106,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 42
+				},
+				{
+					"kind": "m",
+					"root": 42
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 44
+				},
+				{
+					"kind": "m",
+					"root": 44
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 46
+				},
+				{
+					"kind": "m",
+					"root": 46
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 48
+				},
+				{
+					"kind": "m",
+					"root": 48
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 50
+				},
+				{
+					"kind": "m",
+					"root": 50
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 52
+				},
+				{
+					"kind": "m",
+					"root": 52
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 39
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 41
+				},
+				{
+					"kind": "m",
+					"root": 41
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 43
+				},
+				{
+					"kind": "m",
+					"root": 43
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 45
+				},
+				{
+					"kind": "m",
+					"root": 45
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 47
+				},
+				{
+					"kind": "m",
+					"root": 47
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 49
+				},
+				{
+					"kind": "m",
+					"root": 49
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 51
+				},
+				{
+					"kind": "m",
+					"root": 51
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				}
+			]
+		},
+		"PR": {
+			"length": 106,
+			"formula": 106,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 42
+				},
+				{
+					"kind": "m",
+					"root": 42
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 45
+				},
+				{
+					"kind": "m",
+					"root": 45
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 48
+				},
+				{
+					"kind": "m",
+					"root": 48
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 51
+				},
+				{
+					"kind": "m",
+					"root": 51
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 43
+				},
+				{
+					"kind": "m",
+					"root": 43
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 46
+				},
+				{
+					"kind": "m",
+					"root": 46
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 49
+				},
+				{
+					"kind": "m",
+					"root": 49
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 52
+				},
+				{
+					"kind": "m",
+					"root": 52
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 41
+				},
+				{
+					"kind": "m",
+					"root": 41
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 44
+				},
+				{
+					"kind": "m",
+					"root": 44
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 47
+				},
+				{
+					"kind": "m",
+					"root": 47
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 50
+				},
+				{
+					"kind": "m",
+					"root": 50
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 39
+				}
+			]
+		},
+		"LR": {
+			"length": 106,
+			"formula": 106,
+			"hamiltonian": true,
+			"chords": [
+				{
+					"kind": "M",
+					"root": 0
+				},
+				{
+					"kind": "m",
+					"root": 17
+				},
+				{
+					"kind": "M",
+					"root": 31
+				},
+				{
+					"kind": "m",
+					"root": 48
+				},
+				{
+					"kind": "M",
+					"root": 9
+				},
+				{
+					"kind": "m",
+					"root": 26
+				},
+				{
+					"kind": "M",
+					"root": 40
+				},
+				{
+					"kind": "m",
+					"root": 4
+				},
+				{
+					"kind": "M",
+					"root": 18
+				},
+				{
+					"kind": "m",
+					"root": 35
+				},
+				{
+					"kind": "M",
+					"root": 49
+				},
+				{
+					"kind": "m",
+					"root": 13
+				},
+				{
+					"kind": "M",
+					"root": 27
+				},
+				{
+					"kind": "m",
+					"root": 44
+				},
+				{
+					"kind": "M",
+					"root": 5
+				},
+				{
+					"kind": "m",
+					"root": 22
+				},
+				{
+					"kind": "M",
+					"root": 36
+				},
+				{
+					"kind": "m",
+					"root": 0
+				},
+				{
+					"kind": "M",
+					"root": 14
+				},
+				{
+					"kind": "m",
+					"root": 31
+				},
+				{
+					"kind": "M",
+					"root": 45
+				},
+				{
+					"kind": "m",
+					"root": 9
+				},
+				{
+					"kind": "M",
+					"root": 23
+				},
+				{
+					"kind": "m",
+					"root": 40
+				},
+				{
+					"kind": "M",
+					"root": 1
+				},
+				{
+					"kind": "m",
+					"root": 18
+				},
+				{
+					"kind": "M",
+					"root": 32
+				},
+				{
+					"kind": "m",
+					"root": 49
+				},
+				{
+					"kind": "M",
+					"root": 10
+				},
+				{
+					"kind": "m",
+					"root": 27
+				},
+				{
+					"kind": "M",
+					"root": 41
+				},
+				{
+					"kind": "m",
+					"root": 5
+				},
+				{
+					"kind": "M",
+					"root": 19
+				},
+				{
+					"kind": "m",
+					"root": 36
+				},
+				{
+					"kind": "M",
+					"root": 50
+				},
+				{
+					"kind": "m",
+					"root": 14
+				},
+				{
+					"kind": "M",
+					"root": 28
+				},
+				{
+					"kind": "m",
+					"root": 45
+				},
+				{
+					"kind": "M",
+					"root": 6
+				},
+				{
+					"kind": "m",
+					"root": 23
+				},
+				{
+					"kind": "M",
+					"root": 37
+				},
+				{
+					"kind": "m",
+					"root": 1
+				},
+				{
+					"kind": "M",
+					"root": 15
+				},
+				{
+					"kind": "m",
+					"root": 32
+				},
+				{
+					"kind": "M",
+					"root": 46
+				},
+				{
+					"kind": "m",
+					"root": 10
+				},
+				{
+					"kind": "M",
+					"root": 24
+				},
+				{
+					"kind": "m",
+					"root": 41
+				},
+				{
+					"kind": "M",
+					"root": 2
+				},
+				{
+					"kind": "m",
+					"root": 19
+				},
+				{
+					"kind": "M",
+					"root": 33
+				},
+				{
+					"kind": "m",
+					"root": 50
+				},
+				{
+					"kind": "M",
+					"root": 11
+				},
+				{
+					"kind": "m",
+					"root": 28
+				},
+				{
+					"kind": "M",
+					"root": 42
+				},
+				{
+					"kind": "m",
+					"root": 6
+				},
+				{
+					"kind": "M",
+					"root": 20
+				},
+				{
+					"kind": "m",
+					"root": 37
+				},
+				{
+					"kind": "M",
+					"root": 51
+				},
+				{
+					"kind": "m",
+					"root": 15
+				},
+				{
+					"kind": "M",
+					"root": 29
+				},
+				{
+					"kind": "m",
+					"root": 46
+				},
+				{
+					"kind": "M",
+					"root": 7
+				},
+				{
+					"kind": "m",
+					"root": 24
+				},
+				{
+					"kind": "M",
+					"root": 38
+				},
+				{
+					"kind": "m",
+					"root": 2
+				},
+				{
+					"kind": "M",
+					"root": 16
+				},
+				{
+					"kind": "m",
+					"root": 33
+				},
+				{
+					"kind": "M",
+					"root": 47
+				},
+				{
+					"kind": "m",
+					"root": 11
+				},
+				{
+					"kind": "M",
+					"root": 25
+				},
+				{
+					"kind": "m",
+					"root": 42
+				},
+				{
+					"kind": "M",
+					"root": 3
+				},
+				{
+					"kind": "m",
+					"root": 20
+				},
+				{
+					"kind": "M",
+					"root": 34
+				},
+				{
+					"kind": "m",
+					"root": 51
+				},
+				{
+					"kind": "M",
+					"root": 12
+				},
+				{
+					"kind": "m",
+					"root": 29
+				},
+				{
+					"kind": "M",
+					"root": 43
+				},
+				{
+					"kind": "m",
+					"root": 7
+				},
+				{
+					"kind": "M",
+					"root": 21
+				},
+				{
+					"kind": "m",
+					"root": 38
+				},
+				{
+					"kind": "M",
+					"root": 52
+				},
+				{
+					"kind": "m",
+					"root": 16
+				},
+				{
+					"kind": "M",
+					"root": 30
+				},
+				{
+					"kind": "m",
+					"root": 47
+				},
+				{
+					"kind": "M",
+					"root": 8
+				},
+				{
+					"kind": "m",
+					"root": 25
+				},
+				{
+					"kind": "M",
+					"root": 39
+				},
+				{
+					"kind": "m",
+					"root": 3
+				},
+				{
+					"kind": "M",
+					"root": 17
+				},
+				{
+					"kind": "m",
+					"root": 34
+				},
+				{
+					"kind": "M",
+					"root": 48
+				},
+				{
+					"kind": "m",
+					"root": 12
+				},
+				{
+					"kind": "M",
+					"root": 26
+				},
+				{
+					"kind": "m",
+					"root": 43
+				},
+				{
+					"kind": "M",
+					"root": 4
+				},
+				{
+					"kind": "m",
+					"root": 21
+				},
+				{
+					"kind": "M",
+					"root": 35
+				},
+				{
+					"kind": "m",
+					"root": 52
+				},
+				{
+					"kind": "M",
+					"root": 13
+				},
+				{
+					"kind": "m",
+					"root": 30
+				},
+				{
+					"kind": "M",
+					"root": 44
+				},
+				{
+					"kind": "m",
+					"root": 8
+				},
+				{
+					"kind": "M",
+					"root": 22
+				},
+				{
+					"kind": "m",
+					"root": 39
+				}
+			]
+		}
+	}
+}

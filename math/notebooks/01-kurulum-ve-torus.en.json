@@ -1,0 +1,25 @@
+{
+  "cells": {
+    "27924495": "# 1. Setup and torus\n\nBrief section 3: pitch classes, edges, triangles, the Euler characteristic and the P, L, R transformations.\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "m-41d5e259": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
+    "m-7d0c83ba": "## Counts\n\n`Tonnetz.tet(N)` picks the steps closest to the pure intervals in the system that divides the octave into N equal parts: minor third a, major third b and fifth a + b. Nodes, edges and triangles are counted for each N. The Euler characteristic is nodes − edges + triangles. A result of 0 is consistent with the surface being a torus.",
+    "m-10965fdb": "## Closed surface check\n\nFor a surface to be closed, every edge must belong to exactly two triangles. The code counts this for all edges. It also checks that every node belongs to exactly six triangles. If one of the `assert` lines failed, the cell would raise an error.",
+    "m-fdfc0a19": "## The P, L, R transformations\n\nP, L and R take a chord to the neighbouring chord that shares two of its notes. `moving_step` gives how many steps the one changing note moves. `translation` gives how many steps the root of a major chord is shifted when two transformations are applied in a row. Composition rule: PL means first P, then L. In every row of the table the R step is the sum of the P and L steps.",
+    "m-d1dc665e": "## Planar lattice and fundamental parallelogram\n\nThe lattice point (i, j) goes to the pitch i · fifth + j · major third. `kernel_basis` picks two short vectors among the lattice points whose pitch is 0. These two vectors are the sides of the fundamental parallelogram of the torus. The planar lattice repeats itself along these vectors. The figure draws a window of the lattice with 53 divisions.",
+    "m-9823b353": "The same drawing for 12 divisions. Because there are few pitches, the same pitch numbers appear several times in the window."
+  },
+  "alt": {
+    "d1dc665e": [
+      {
+        "tr": "53 bölünmeli Tonnetz kafesinin bir penceresi. M(0) majör üçgeni dolu, m(0) minör üçgeni taralı çizilmiş.",
+        "en": "A window of the Tonnetz lattice with 53 divisions. The major triangle M(0) is filled and the minor triangle m(0) is hatched."
+      }
+    ],
+    "9823b353": [
+      {
+        "tr": "12 bölünmeli Tonnetz kafesinin bir penceresi. M(0) majör üçgeni dolu, m(0) minör üçgeni taralı çizilmiş.",
+        "en": "A window of the Tonnetz lattice with 12 divisions. The major triangle M(0) is filled and the minor triangle m(0) is hatched."
+      }
+    ]
+  }
+}

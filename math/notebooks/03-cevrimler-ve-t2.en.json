@@ -1,0 +1,18 @@
+{
+  "cells": {
+    "26115c5b": "# 3. Cycles and T2\n\nBrief 4.2: the lengths of the PL, PR and LR cycles, compared with the formula 2N / gcd(N, d).\n\nThis notebook produces computations and figures. The proofs and the report text belong to the students.",
+    "m-9187e9bc": "## Setup\n\nLoads the package and the plotting library. `kaydet` saves a figure as PNG and SVG into `rapor/sekiller`. `tablo_yaz` writes a table as CSV into `rapor/tablolar` and prints it. `t53` is the Tonnetz with 53 divisions, used in the rest of the notebook.",
+    "m-61d3994a": "## Cycle lengths\n\n`cycle_length(t, \"PL\")` starts from the chord M(0), applies P and L in turn and counts how many chords are visited before returning to the start. The table gives the intervals, the P, L, R steps and the lengths of the three cycles for each N.",
+    "m-f5de64db": "## Checking the formula\n\nThe formula for the cycle length is 2N / gcd(N, d). d is the major third b for PL, the minor third a for PR and the fifth a + b for LR. The loop tries every N from 5 to 200. `Tonnetz.tet` raises an error for values of N that give no valid network, and those values are skipped. For every remaining N the direct count is compared with the formula.",
+    "m-8dc888b9": "## Comparing 12 and 53\n\nOn the left all chords of the PL cycle for 12 divisions are drawn, on the right the first 12 chords of the same cycle for 53 divisions. The numbers in the titles come from the computation.",
+    "m-e4273609": "For 53 divisions the number of chords, whether all chords are different and the first six chords are printed for each of the three cycles. If a cycle visits every chord exactly once, its length equals the total number of chords."
+  },
+  "alt": {
+    "8dc888b9": [
+      {
+        "tr": "Yan yana iki kafes. Solda 12 bölünmede PL çevriminin bütün akorları, sağda 53 bölünmede PL çevriminin ilk 12 akoru işaretlenmiş.",
+        "en": "Two lattices side by side. On the left all chords of the PL cycle for 12 divisions are marked, on the right the first 12 chords of the PL cycle for 53 divisions."
+      }
+    ]
+  }
+}

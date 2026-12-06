@@ -1,0 +1,19 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"home_title": "53 Komalık Tonnetz: Türk müziği perdeleri torus üzerinde",
+	"home_question": "24 perdelik Türk müziği sistemi, 53 komalık Tonnetz torusunun neresinde durur?",
+	"home_lede": "Oktavı 53 eşit komaya bölen ağda her üçgen bir akordur. Bu sitede ağı gezebilir, akorları dinleyebilir ve her sayının nasıl hesaplandığını görebilirsiniz.",
+	"home_cta": "Kafesi aç",
+	"home_figure_caption": "53 perdelik ağın bir parçası. Koyu düğümler, 24 ardışık beşliden oluşan zincirdir. Dolu üçgenler, bütün sesleri bu zincirde bulunan {total} akordur.",
+	"home_assumption": "AEU perdelerinin bu zincir olduğu ve zincirin başlangıç perdesi henüz kaynaktan doğrulanmadı. Akor sayısı başlangıç perdesine bağlı değildir.",
+	"home_pages_heading": "Sayılar ve sayfalar",
+	"home_page_tonnetz": "{nodes} perde, {edges} kenar, {triangles} üçgen. Bir üçgene dokunun ve akoru dinleyin.",
+	"home_page_torus": "Kafes kıvrılıp kendi üzerine kapanır. Euler karakteristiği {euler} çıkar.",
+	"home_page_aeu": "24 perdelik zincirin içinde tam {total} akor bulunur. Zinciri uzatıp kısaltın.",
+	"home_page_cevrimler": "53 bölünmede PL çevrimi {long} akorun hepsini dolaşır. 12 bölünmede {short} akorda kapanır.",
+	"home_page_cap": "Herhangi iki perde arasında en çok {diameter} adım vardır.",
+	"home_page_makamlar": "{count} makam dizisinin ağ üzerindeki şekli ve içerdiği akorlar.",
+	"home_page_sunum": "On dakikalık sunum için tam ekran kip. Ok tuşlarıyla ilerler.",
+	"home_open": "{page} sayfasını aç",
+	"home_page_kod": "{notebooks} defter ve {files} kaynak dosyası. Her sayının hangi kodla hesaplandığını okuyun."
+}

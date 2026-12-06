@@ -1,0 +1,10 @@
+{
+	// Cloudflare Workers statik varlıkları: yalnız build/ klasörü sunulur, Worker kodu yoktur.
+	// Yayın: bun run build && bunx wrangler deploy. Yayın tarihi için brif bölüm 8.2'ye bakın.
+	"name": "tonnetz-53",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./build",
+		"html_handling": "auto-trailing-slash"
+	}
+}

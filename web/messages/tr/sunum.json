@@ -13,7 +13,7 @@
 	"sunum_go": "{n}. adıma git: {title}",
 	"sunum_s1_nav": "Soru",
 	"sunum_s1_title": "{pitches} perdelik Türk müziği sistemi, {n} komalık Tonnetz torusunun neresinde durur?",
-	"sunum_s1_text": "Oktavı {n} eşit komaya bölüyoruz. Perdeleri beşli ve üçlülerle bağlayınca bir ağ çıkıyor.",
+	"sunum_s1_text": "Oktavı {n} eşit komaya bölüyoruz. Perdeleri beşli ve üçlülerle bağlayınca bir ağ çıkıyor. Bu ağda akorları sayıyor, bulduğumuz kuralları teorem adayı olarak sunuyoruz.",
 	"sunum_s2_nav": "Kafes",
 	"sunum_s2_title": "Her üçgen bir akor",
 	"sunum_s2_text": "{nodes} perde, {edges} kenar, {triangles} üçgen. Yukarı bakan üçgen majör, aşağı bakan üçgen minör akordur. Bir akorun P, L ve R komşuları onunla birer kenar paylaşır.",

@@ -13,7 +13,7 @@
 	"sunum_go": "Go to step {n}: {title}",
 	"sunum_s1_nav": "Question",
 	"sunum_s1_title": "Where does the {pitches}-pitch system of Turkish music sit on the {n}-comma Tonnetz torus?",
-	"sunum_s1_text": "We divide the octave into {n} equal commas. Joining pitches by fifths and thirds gives a network.",
+	"sunum_s1_text": "We divide the octave into {n} equal commas. Joining pitches by fifths and thirds gives a network. On this network we count chords and present the rules we find as theorem candidates.",
 	"sunum_s2_nav": "Lattice",
 	"sunum_s2_title": "Every triangle is a chord",
 	"sunum_s2_text": "{nodes} pitches, {edges} edges, {triangles} triangles. A triangle pointing up is a major chord, one pointing down is a minor chord. The P, L and R neighbours of a chord each share one edge with it.",

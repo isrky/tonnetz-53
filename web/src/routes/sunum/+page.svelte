@@ -77,6 +77,8 @@
 		title: string;
 		text?: string;
 		assumption?: string;
+		/** İspatı henüz yazılmamış sav için “Teorem adayı” notu. */
+		candidate?: string;
 	};
 
 	const cycleRef = cycles[refKey][WORD];
@@ -113,7 +115,8 @@
 				euler: counts.euler,
 				v1: vector(counts.kernel_basis[0]),
 				v2: vector(counts.kernel_basis[1])
-			})
+			}),
+			candidate: m.sunum_s3_candidate()
 		},
 		{
 			figure: 'aeu',
@@ -306,6 +309,12 @@
 				<p class="flex items-start gap-3 text-base lg:text-lg">
 					<span class="mt-1 badge shrink-0 badge-warning">{m.assumption_badge()}</span>
 					<span>{step.assumption}</span>
+				</p>
+			{/if}
+			{#if step.candidate}
+				<p class="flex items-start gap-3 text-base lg:text-lg">
+					<span class="mt-1 badge shrink-0 badge-warning">{m.cevrimler_theorem_badge()}</span>
+					<span>{step.candidate}</span>
 				</p>
 			{/if}
 			{#if cycle}

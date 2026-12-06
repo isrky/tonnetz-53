@@ -1,50 +1,48 @@
-// build/ içindeki ön işlenmiş sayfalardan build/sitemap.xml üretir (bun run build sonunda çalışır).
-// Her sayfa, Türkçe ve İngilizce karşılıklarıyla birlikte yazılır.
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join, relative, sep } from 'node:path';
-import { fileURLToPath } from 'node:url';
+// bun run build sonunda çalışır: build/robots.txt ve build/sitemap.xml dosyalarını üretir.
+// site.json içinde indexable true iken (şimdiki durum) ikisi de üretilir. Değer false yapılırsa
+// sayfalar noindex taşır, site haritası üretilmez ve robots.txt onu göstermez.
+import { readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { build, builtRoutes, root } from './routes.mjs';
 
-const root = fileURLToPath(new URL('..', import.meta.url));
-const build = join(root, 'build');
 const site = JSON.parse(readFileSync(join(root, 'site.json'), 'utf8'));
 const LOCALES = ['tr', 'en'];
-const SKIP = new Set(['404.html']);
+const sitemapPath = join(build, 'sitemap.xml');
 
-function* htmlFiles(dir) {
-	for (const entry of readdirSync(dir, { withFileTypes: true })) {
-		const path = join(dir, entry.name);
-		if (entry.isDirectory()) {
-			if (entry.name !== '_app') yield* htmlFiles(path);
-		} else if (entry.name.endsWith('.html')) yield path;
-	}
-}
+const robots = [
+	site.indexable
+		? '# Tarama ve dizine ekleme serbesttir.'
+		: '# Tarama serbesttir. Sayfalar noindex etiketi taşıdığı için dizine eklenmez (site.json).',
+	'User-agent: *',
+	'Disallow:',
+	...(site.indexable ? ['', `Sitemap: ${site.url}/sitemap.xml`] : [])
+];
+writeFileSync(join(build, 'robots.txt'), robots.join('\n') + '\n');
+console.log('yazıldı: build/robots.txt');
 
-/** build/aeu.html -> /aeu, build/index.html -> /, build/en.html -> /en */
-function route(file) {
-	const rel = relative(build, file).split(sep).join('/');
-	if (SKIP.has(rel)) return null;
-	const path = '/' + rel.replace(/(^|\/)index\.html$/, '').replace(/\.html$/, '');
-	return path.length > 1 ? path.replace(/\/$/, '') : '/';
-}
+if (!site.indexable) {
+	rmSync(sitemapPath, { force: true });
+	console.log('site haritası üretilmedi: site.json içinde indexable false');
+} else {
+	const routes = new Set(builtRoutes());
+	const isEnglish = (r) => r === '/en' || r.startsWith('/en/');
+	const english = (r) => (r === '/' ? '/en' : `/en${r}`);
+	const base = [...routes].filter((r) => !isEnglish(r)).sort();
 
-const routes = new Set([...htmlFiles(build)].map(route).filter(Boolean));
-const isEnglish = (r) => r === '/en' || r.startsWith('/en/');
-const english = (r) => (r === '/' ? '/en' : `/en${r}`);
-const base = [...routes].filter((r) => !isEnglish(r)).sort();
+	const url = (path) => site.url + path;
+	const entries = base.flatMap((r) => {
+		const versions = { tr: r, ...(routes.has(english(r)) ? { en: english(r) } : {}) };
+		const links = LOCALES.filter((l) => versions[l])
+			.map((l) => `\t\t<xhtml:link rel="alternate" hreflang="${l}" href="${url(versions[l])}" />`)
+			.join('\n');
+		return Object.values(versions).map(
+			(path) => `\t<url>\n\t\t<loc>${url(path)}</loc>\n${links}\n\t</url>`
+		);
+	});
 
-const url = (path) => site.url + path;
-const entries = base.flatMap((r) => {
-	const versions = { tr: r, ...(routes.has(english(r)) ? { en: english(r) } : {}) };
-	const links = LOCALES.filter((l) => versions[l])
-		.map((l) => `\t\t<xhtml:link rel="alternate" hreflang="${l}" href="${url(versions[l])}" />`)
-		.join('\n');
-	return Object.values(versions).map(
-		(path) => `\t<url>\n\t\t<loc>${url(path)}</loc>\n${links}\n\t</url>`
+	writeFileSync(
+		sitemapPath,
+		`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`
 	);
-});
-
-writeFileSync(
-	join(build, 'sitemap.xml'),
-	`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`
-);
-console.log(`yazıldı: build/sitemap.xml (${entries.length} adres)`);
+	console.log(`yazıldı: build/sitemap.xml (${entries.length} adres)`);
+}

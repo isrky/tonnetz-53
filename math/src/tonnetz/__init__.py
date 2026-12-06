@@ -18,7 +18,7 @@ from .lattice import kernel_basis, pitch_at, representatives
 from .plr import L, P, R, apply, cycle, cycle_length, moving_step, translation
 from .scales import INTERVALS_53, MAKAMS_53, analyze, canonical_shape, makam_tonic, parse_steps, scale
 
-# Brifteki tabloda geçen eşit bölünmeler.
+# Proje belgesindeki tabloda geçen eşit bölünmeler.
 TETS = (12, 19, 31, 41, 53)
 
 __all__ = [

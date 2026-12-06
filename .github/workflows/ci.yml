@@ -1,4 +1,5 @@
-# Her gönderimde ve çekme isteğinde: Python testleri, TypeScript birim testleri, lint ve tür denetimi.
+# Her gönderimde ve çekme isteğinde: Python testleri, veri eşliği, tür denetimi, lint,
+# birim testleri, yapı ve uçtan uca testler.
 name: Denetim
 
 on:
@@ -26,6 +27,12 @@ jobs:
         with:
           python-version: '3.13'
       - run: uv run pytest
+      - name: Veri dosyalarını yeniden üret
+        run: |
+          uv run python export.py
+          uv run python export_code.py
+      - name: Veri kodla eş mi
+        run: git diff --exit-code -- ../data
 
   web:
     name: Web sitesi
@@ -40,3 +47,14 @@ jobs:
       - run: bun run check
       - run: bun run lint
       - run: bun run test:unit -- --run --project server
+      - name: Tarayıcıyı kur
+        run: bunx playwright install --with-deps chromium
+      - name: Uçtan uca testler (iki yapıyı da üretir)
+        run: bun run test:e2e
+      - name: Hata kayıtlarını sakla
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-sonuclari
+          path: web/test-results
+          retention-days: 7

@@ -11,6 +11,8 @@
 	onMount(() => {
 		prefs.load();
 		document.documentElement.lang = getLocale();
+		// Sayfa etkileşime hazır: bütün bileşenler bağlandı. Uçtan uca testler bu işareti bekler.
+		document.documentElement.dataset.ready = 'true';
 	});
 </script>
 

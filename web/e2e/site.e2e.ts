@@ -51,6 +51,8 @@ async function open(page: Page, project: string, route: string, locale: Locale =
 		await page.goto(locale === 'en' ? `/en${route === '/' ? '' : route}` : route);
 	}
 	await expect(page.locator('h1').first()).toBeVisible();
+	// Tuş ve tıklama dinleyicileri bağlanmadan etkileşime geçilmez (kök +layout.svelte).
+	await expect(page.locator('html')).toHaveAttribute('data-ready', 'true');
 }
 
 for (const locale of ['tr', 'en'] as const) {

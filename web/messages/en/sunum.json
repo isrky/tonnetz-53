@@ -20,6 +20,7 @@
 	"sunum_s3_nav": "Torus",
 	"sunum_s3_title": "The lattice closes into a torus",
 	"sunum_s3_text": "Nodes minus edges plus triangles: {nodes} − {edges} + {triangles} = {euler}. This value is consistent with a torus. The lattice repeats itself under the translations ({v1}) and ({v2}).",
+	"sunum_s3_candidate": "The proof that the lattice is a torus has not been written yet.",
 	"sunum_s4_nav": "AEU",
 	"sunum_s4_title": "{total} chords in the {n}-pitch chain",
 	"sunum_s4_text": "A chain of {n} consecutive fifths contains exactly {major} major and {minor} minor chords. The count follows the formula 2·(n − {span}). The formula holds from n = {lo} to n = {hi}.",

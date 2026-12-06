@@ -49,4 +49,7 @@ bun run build:offline                        # tek dosyalık çevrim dışı sü
 
 ## Lisans
 
-Henüz bir lisans seçilmedi. Lisans dosyası eklenene kadar bütün hakları saklıdır.
+- Kod (`math/`, `web/` ve betikler): MIT lisansı, [LICENSE](LICENSE).
+- İçerik (belgeler, site metinleri, şekiller, görseller ve `data/` altındaki veriler): Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0), [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0).
+
+İçeriği kullanırken “Tonnetz-53 proje ekibi” adını ve sitenin adresini (`https://tonnetz.isrky.com`) belirtmeniz yeterlidir.

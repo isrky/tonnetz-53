@@ -20,6 +20,7 @@
 	"sunum_s3_nav": "Torus",
 	"sunum_s3_title": "Kafes kapanınca torus olur",
 	"sunum_s3_text": "Düğüm eksi kenar artı üçgen: {nodes} − {edges} + {triangles} = {euler}. Bu değer torusla uyumludur. Kafes ({v1}) ve ({v2}) ötelemeleriyle kendini yineler.",
+	"sunum_s3_candidate": "Kafesin torus olduğunun ispatı henüz yazılmadı.",
 	"sunum_s4_nav": "AEU",
 	"sunum_s4_title": "{n} perdelik zincirde {total} akor",
 	"sunum_s4_text": "{n} ardışık beşlilik zincir tam {major} majör ve {minor} minör akor içerir. Sayım 2·(n − {span}) formülüne uyar. Formül n = {lo} ile n = {hi} arasında tutar.",

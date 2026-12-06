@@ -254,14 +254,14 @@ Jüri sunumunda ve stantta kullanılacak görsel katman. İki kullanım: (a) ö�
 
 ## 10. Açık sorular listesi
 
-1. AEU 24 perdesinin beşli zinciri olarak tanımı (V1). Başlangıç konumu ve perde tablosu ikincil kaynaklardan yazıldı (bölüm 4.1). V1 ve V2 için hangi nazariyat kitabının esas alınacağı ve tam metni kimin okuyacağı kararı bekliyor.
-2. Makam dizilerinin koma adımları (V2). Hicaz düzeltildi (bölüm 4.4). Hümâyun'un yedinci dizi olarak eklenip eklenmeyeceği kararı bekliyor.
+1. AEU 24 perdesinin beşli zinciri olarak tanımı (V1). Başlangıç konumu ve perde tablosu ikincil kaynaklardan yazıldı (bölüm 4.1). Karar (6 Aralık 2026): V1 ve V2 için H. S. Arel'in *Türk Mûsikîsi Nazariyatı Dersleri* kitabı esas alınır ve tam metni danışman öğretmen okur. Okuma yapılana kadar V1 ve V2 **[VARSAYIM]** olarak kalır.
+2. Makam dizilerinin koma adımları (V2). Hicaz düzeltildi (bölüm 4.4). Karar (6 Aralık 2026): Hümâyun yedinci dizi olarak eklenmez. Altı diziyle çalışılır, Hümâyun raporda gelecek çalışma olarak anılabilir.
 3. ~~T1 formülünün geçerli olduğu kesin n aralığı.~~ Yanıtlandı: 9 ≤ n ≤ 45 (bölüm 4.1).
 4. Tematik alan için son karar (öneri: STEAM).
 5. Rehberin 3.6.6 bölümü ve yapay zekâ kullanım kuralları.
 6. Öğrencilerin sınıf düzeyi, müzik altyapısı ve ekipteki kişi sayısı.
 7. ~~Sitenin alan adı.~~ Yanıtlandı: site `tonnetz.isrky.com` adresinde yayında (Cloudflare). Site arama motorlarına açıktır (proje sahibinin kararı, 6 Aralık 2026, bölüm 8.2).
-8. Cloudflare Web Analytics kapatılacak mı, açık kalacaksa sitede nasıl belirtilecek (bölüm 8.2).
-9. Depoya hangi lisans konacak.
-10. Brif herkese açık bir belge olarak siteden bağlanacak mı. Şimdilik sitede “proje belgesi” adıyla anılıyor ve bağlantı verilmiyor.
-11. Sunumun ilk adımındaki cümle. “Bu ağda sayıyor ve ispatlıyoruz.” cümlesi ispatlar yazılana kadar kaldırıldı. Yeni cümleyi öğrenciler yazacak. İspatlar tamamlanınca “Teorem adayı” rozetleri de güncellenecek.
+8. ~~Cloudflare Web Analytics kapatılacak mı.~~ Yanıtlandı (6 Aralık 2026): açık kalır (bölüm 8.2).
+9. ~~Depoya hangi lisans konacak.~~ Yanıtlandı (6 Aralık 2026): kod MIT, içerik ve görseller CC BY 4.0 (`LICENSE`, `LICENSE-CC-BY-4.0`, kök `README.md`).
+10. ~~Brif herkese açık bir belge olarak siteden bağlanacak mı.~~ Yanıtlandı (6 Aralık 2026): depoda kalır, siteden bağlanmaz. Sitede “proje belgesi” adıyla anılır.
+11. Sunumun ilk adımındaki cümle. “Bu ağda sayıyor ve ispatlıyoruz.” cümlesi ispatlar yazılana kadar kaldırıldı. Proje sahibi yeni cümleyi seçecek (6 Aralık 2026, adaylar sunuldu). Sunumun torus adımı da ispat yazılana kadar “Teorem adayı” rozeti taşır. İspatlar tamamlanınca “Teorem adayı” rozetleri güncellenecek.

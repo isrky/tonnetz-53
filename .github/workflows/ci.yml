@@ -1,0 +1,42 @@
+# Her gönderimde ve çekme isteğinde: Python testleri, TypeScript birim testleri, lint ve tür denetimi.
+name: Denetim
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  math:
+    name: Matematik çekirdeği
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: math
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.13'
+      - run: uv run pytest
+
+  web:
+    name: Web sitesi
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run check
+      - run: bun run lint
+      - run: bun run test:unit -- --run --project server

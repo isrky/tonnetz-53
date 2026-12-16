@@ -8,6 +8,9 @@
 
 	let { children }: LayoutProps = $props();
 
+	// Kök yollar file:// altında çözülmez. Çevrim dışı sürüm yalnız gömülü SVG'yi kullanır.
+	const offline = __OFFLINE__;
+
 	onMount(() => {
 		prefs.load();
 		document.documentElement.lang = getLocale();
@@ -15,7 +18,11 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	{#if !offline}
+		<link rel="icon" href="/favicon.ico" sizes="32x32" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+	{/if}
+	<link rel="icon" href={favicon} type="image/svg+xml" />
 </svelte:head>
 
 {@render children()}

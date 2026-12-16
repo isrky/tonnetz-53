@@ -13,9 +13,12 @@ SvelteKit 3 (Svelte 5 runes), TypeScript, Bun, Tailwind 4, daisyUI 5, Paraglide 
 | `bun run build:offline`                                                   | Çift tıklamayla açılan sürüm: `build-offline/index.html`. Hash yönlendirme, her şey tek dosyada.                      |
 | `bun run test:e2e`                                                        | Playwright: her sayfayı iki dilde ve iki yapıda açar, dış istek ve taşma olmadığını denetler. Önce iki yapıyı üretir. |
 | `bun run lint`                                                            | Biçim (Prettier) ve ESLint denetimi.                                                                                  |
+| `bun run simge`                                                           | Site simgesini `src/lib/assets/favicon.svg` dosyasından yeniden üretir.                                               |
 | `node scripts/shot.mjs <klasör> <url> [ad] [genişlik] [yükseklik] [tema]` | Ekran görüntüsü alır, taşma ve dış istekleri bildirir.                                                                |
 
 NixOS'ta Playwright için: `export PW_CHROMIUM=$PLAYWRIGHT_BROWSERS_PATH/chromium-1248/chrome-linux64/chrome`. Başsız kipte torusun (WebGL) çizilmesi için komutlar `env -u WAYLAND_DISPLAY -u DISPLAY` ile çalıştırılır.
+
+Site simgesinin kaynağı `src/lib/assets/favicon.svg` dosyasıdır. Değiştirince `bun run simge` çalıştırın ve yeniden üretilen `static/favicon.ico` ile `static/apple-touch-icon.png` dosyalarını da depoya ekleyin. 16 pikselde net kalması için koordinatları çift sayıda tutun.
 
 `vite preview` en son üretilen yapıyı sunar. Herkese açık siteyi önizlemeden önce `bun run build` çalıştırın.
 
